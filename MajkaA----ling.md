@@ -14,7 +14,9 @@
 
 <br><br><br>
 ![personas](http://img.scoop.it/FW-KegjgKv0HyRAnYGkeLDl72eJkfbmt4t8yenImKBVvK0kTmF0xjctABnaLJIm9)
-<br><br>La [sociolingüística](http://es.wikipedia.org/wiki/Socioling%C3%BC%C3%ADstica) es un campo, que se dedica a estudiar la estrecha relación existente entre el lenguaje y la  sociedad.Estudia las distintas variantes lingüísticas que se dan en grupos humanos separables por ciertas variables sociales.La sociolingüística, en concreto estudia,las lenguas en su contexto social.Establece correlaciones entre comportamiento lingüístico y el contexto socio-situacional.Privilegia la perspectiva social e intenta comprender cómo si manifiesta la variación, qué factores la determinan, qué variantes lingüísticas caracterizan los distintos grupos sociales.
+
+<br><h5><i>¿Qué es la socioligüística?</h5></i></br>
+La [sociolingüística](http://es.wikipedia.org/wiki/Socioling%C3%BC%C3%ADstica) es un campo, que se dedica a estudiar la estrecha relación existente entre el lenguaje y la  sociedad.Estudia las distintas variantes lingüísticas que se dan en grupos humanos separables por ciertas variables sociales.La sociolingüística, en concreto estudia,las lenguas en su contexto social.Establece correlaciones entre comportamiento lingüístico y el contexto socio-situacional.Privilegia la perspectiva social e intenta comprender cómo si manifiesta la variación, qué factores la determinan, qué variantes lingüísticas caracterizan los distintos grupos sociales.
 
 
 
