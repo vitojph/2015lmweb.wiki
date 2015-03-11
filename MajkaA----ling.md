@@ -25,16 +25,20 @@ Según su frecuencia de aparición, la relación entre la forma lingüística y 
 <li><type="disc">probablística
 </lu>
 <br>Los marcadores sociolingüísticos pueden encontrarse en distintos niveles del análisis lingüístico:[fonológico,]( http://es.wikipedia.org/wiki/Fonolog%C3%ADa)[morfológico,]( http://es.wikipedia.org/wiki/Morfolog%C3%ADa_ling%C3%BC%C3%ADstica)[sintáctico,]( http://es.wikipedia.org/wiki/An%C3%A1lisis_sint%C3%A1ctico_%28ling%C3%BC%C3%ADstica%29)[discursivo,](http://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica_del_texto)[léxico.](http://es.wikipedia.org/wiki/L%C3%A9xico)No todos los niveles, sin embargo, se comportan de la misma manera a su marcación social.</br>
-</br><h5><i>Tipos de marcadores lingüísticos</h5></i></br>
+<br><h5><i>Tipos de marcadores lingüísticos</i></h5></br>
 Factores lingüísticos internos.Normalmente se consideran los siguientes:
+<p>
+<lu>
+<li type="circle">distribucionales </li>
+<li type="circle">contextuales</li>
+<li type="circle">funcionales</li>
 </lu>
-<li><type="circle">distribucionales 
-<li><type="circle">contextuales
-<li><type="circle">funcionales
-</lu><br>
- Factores sociales, llamados sociolingüísticoso o extralingúísticos porque son externos a la estructura lingüística.
+</p>
+ Factores sociales, llamados sociolingüísticos o extralingúísticos porque son externos a la estructura lingüística.
+<p>
+<lu>
+<li type="circle">la edad </li>
+<li type="circle">el sexo </li>
+<li type="circle">nivel sociocultural </li>
 </lu>
-<li><type="circle">la edad 
-<li><type="circle">el sexo
-<li><type="circle">nivel sociocultural 
-</lu>
+</p>
