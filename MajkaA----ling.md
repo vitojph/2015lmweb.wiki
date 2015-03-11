@@ -18,6 +18,23 @@
 <br><h5><i>¿Qué es la socioligüística?</h5></i></br>
 La [sociolingüística](http://es.wikipedia.org/wiki/Socioling%C3%BC%C3%ADstica) es un campo, que se dedica a estudiar la estrecha relación existente entre el lenguaje y la  sociedad.Estudia las distintas variantes lingüísticas que se dan en grupos humanos separables por ciertas variables sociales.La sociolingüística, en concreto estudia,las lenguas en su contexto social.Establece correlaciones entre comportamiento lingüístico y el contexto socio-situacional.Privilegia la perspectiva social e intenta comprender cómo si manifiesta la variación, qué factores la determinan, qué variantes lingüísticas caracterizan los distintos grupos sociales.
 <br><h5><i><a name="Lenguaje e identidad">Lenguaje e identidad</a></h5></i></br>
-Un marcador sociolingüístico es una forma  lingüística que se correlaciona con alguna categoría social (marcador de identidad)o una situación comunicativa particular(marcador de situación)
-
-
+Un marcador sociolingüístico es una forma  lingüística que se correlaciona con alguna categoría social (marcador de identidad)o una situación comunicativa particular(marcador de situación).
+Según su frecuencia de aparición, la relación entre la forma lingüística y el contexto social puede ser:
+</lu>
+<li><type="disc">invariante
+<li><type="disc">probablística
+</lu>
+<br>Los marcadores sociolingüísticos pueden encontrarse en distintos niveles del análisis lingüístico:[fonológico,]( http://es.wikipedia.org/wiki/Fonolog%C3%ADa)[morfológico,]( http://es.wikipedia.org/wiki/Morfolog%C3%ADa_ling%C3%BC%C3%ADstica)[sintáctico,]( http://es.wikipedia.org/wiki/An%C3%A1lisis_sint%C3%A1ctico_%28ling%C3%BC%C3%ADstica%29)[discursivo,](http://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica_del_texto)[léxico.](http://es.wikipedia.org/wiki/L%C3%A9xico)No todos los niveles, sin embargo, se comportan de la misma manera a su marcación social.</br>
+</br><h5><i>Tipos de marcadores lingüísticos</h5></i></br>
+Factores lingüísticos internos.Normalmente se consideran los siguientes:
+</lu>
+<li><type="circle">distribucionales 
+<li><type="circle">contextuales
+<li><type="circle">funcionales
+</lu><br>
+ Factores sociales, llamados sociolingüísticoso o extralingúísticos porque son externos a la estructura lingüística.
+</lu>
+<li><type="circle">la edad 
+<li><type="circle">el sexo
+<li><type="circle">nivel sociocultural 
+</lu>
