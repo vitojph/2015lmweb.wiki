@@ -1,15 +1,16 @@
 
 <h1> Mejores series de televisión 2014 </h1>
 
-<p> Entre los estrenos y las ya consolidadas, 2014 ha sido un gran año para las series de televisión. Algunas llevan años emitiéndose, otras han ofrecido su segunda temporada y el resto ha llegado este año para quedarse para siempre en nuestras memorias. </p>
+<h2> Entre los estrenos y las ya consolidadas, 2014 ha sido un gran año para las series de televisión. Algunas llevan años emitiéndose, otras han ofrecido su segunda temporada y el resto ha llegado este año para quedarse para siempre en nuestras memorias. </h2>
 
 <ol>
-<li>Juego de Tronos</li>
+<li><b>Juego de Tronos</b></li> 
+<p> Basada en la novela de fantasía escrita por el autor estadounidense George R. R. Martin en 1996 y ganadora del premio Locus en 1997. Se trata de la primera entrega de la serie de gran popularidad Canción de hielo y fuego. La novela se caracteriza por su estética medieval 1 , el uso de numerosos personajes bien detallados, la contraposición de puntos de vista de los múltiples protagonistas, su trama con giros inesperados y un uso sutil y moderado de los aspectos mágicos tan comunes en otras obras de fantasía. </p>
 <li>The walking Dead</li>
 <li>The Big Bang Theory</li>
 <li>Modern Family</li>
 <li>Los Simpsons</li>
-<li>True Detective</li>
+
 </ol>
 
 <p><b>hola</b></p>
