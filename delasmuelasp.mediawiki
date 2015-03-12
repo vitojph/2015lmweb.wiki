@@ -8,6 +8,8 @@
 <li><b>Juego de Tronos</b></li> 
 <p> Basada en la novela de fantasía escrita por el autor estadounidense George R. R. Martin en 1996 y ganadora del premio Locus en 1997. Se trata de la primera entrega de la serie de gran popularidad Canción de hielo y fuego. La novela se caracteriza por su estética medieval 1 , el uso de numerosos personajes bien detallados, la contraposición de puntos de vista de los múltiples protagonistas, su trama con giros inesperados y un uso sutil y moderado de los aspectos mágicos tan comunes en otras obras de fantasía. </p>
 
+<img src="http://alicantenews.es/wp-content/uploads/2015/02/wpid-juego_de_tronos.jpg alt=>
+
 <li><b>The walking Dead</b></li>
 <p>The Walking Dead es una serie de televisión dramática y de terror estadounidense creada y producida por Frank Darabont y basada en el cómic homónimo de Robert Kirkman. La serie se sitúa en un mundo post-apocalíptico y es protagonizada por Rick Grimes (Andrew Lincoln) un oficial de policía que al despertar de un coma se encuentra con un mundo repleto de zombis salvajes (denominados «caminantes»).</p>
 <li><b>The Big Bang Theory</b></li>
