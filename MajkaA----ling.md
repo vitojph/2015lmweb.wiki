@@ -42,3 +42,4 @@ Factores lingüísticos internos.Normalmente se consideran los siguientes:
 <li type="circle">nivel sociocultural </li>
 </lu>
 </p>
+<br><h5><i>Marcaciones sociales y variedad estándar </i></h5></br>
