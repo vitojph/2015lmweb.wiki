@@ -1,15 +1,20 @@
 
 <h1> Mejores series de televisión 2014 </h1>
 
-<h2> Entre los estrenos y las ya consolidadas, 2014 ha sido un gran año para las series de televisión. Algunas llevan años emitiéndose, otras han ofrecido su segunda temporada y el resto ha llegado este año para quedarse para siempre en nuestras memorias. </h2>
+<h3> Entre los estrenos y las ya consolidadas, 2014 ha sido un gran año para las series de televisión. Algunas llevan años emitiéndose, otras han ofrecido su segunda temporada y el resto ha llegado este año para quedarse para siempre en nuestras memorias. </h3>
 
 <ol>
 <li><b>Juego de Tronos</b></li> 
 <p> Basada en la novela de fantasía escrita por el autor estadounidense George R. R. Martin en 1996 y ganadora del premio Locus en 1997. Se trata de la primera entrega de la serie de gran popularidad Canción de hielo y fuego. La novela se caracteriza por su estética medieval 1 , el uso de numerosos personajes bien detallados, la contraposición de puntos de vista de los múltiples protagonistas, su trama con giros inesperados y un uso sutil y moderado de los aspectos mágicos tan comunes en otras obras de fantasía. </p>
-<li>The walking Dead</li>
-<li>The Big Bang Theory</li>
-<li>Modern Family</li>
-<li>Los Simpsons</li>
+<li><b>The walking Dead</b></li>
+<p>The Walking Dead es una serie de televisión dramática y de terror estadounidense creada y producida por Frank Darabont y basada en el cómic homónimo de Robert Kirkman. La serie se sitúa en un mundo post-apocalíptico y es protagonizada por Rick Grimes (Andrew Lincoln) un oficial de policía que al despertar de un coma se encuentra con un mundo repleto de zombis salvajes (denominados «caminantes»).</p>
+<li><b>The Big Bang Theory</b></li>
+<p> La serie contiene una gran cantidad de situaciones muy cómicas y referencias a principios y teorías físicas auténticas, aunque son simplificados al máximo para poder ser entendidos rápidamente por la audiencia que no posea estudios en física, matemáticas o ingeniería.</p>
+<li><b>Modern Family</b></li>
+<p>Es una serie que comparte historias sobre sus propias "familias modernas". El estreno generó buenas críticas y fue seguido por 12,61 millones de espectadores.1 2 Desde el principio fue considerada como una de las favoritas para los Premios Emmy de 2010. </p>
+<li><b>Los Simpsons</b></li>
+<p>
+Los Simpson (en inglés, The Simpsons) es una serie estadounidense de comedia, en formato de animación, creada por Matt Groening para Fox Broadcasting Company y emitida en varios países del mundo. La serie es una sátira de la sociedad estadounidense que narra la vida y el día a día de una familia de clase media de ese país (cuyos miembros son Homer, Marge, Bart, Lisa y Maggie Simpson) que vive en un pueblo ficticio llamado Springfield. </p>
 
 </ol>
 
