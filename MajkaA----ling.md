@@ -44,7 +44,7 @@ Según su frecuencia de aparición, la relación entre la forma lingüística y 
 </lu>
 </p>
 <h5><i<a name="4enlace">Marcaciones sociales y variedad estándar </a></i></h5>
-Una lengua como español está compuesta por diferentes  tipos de variedades:
+Una lengua como el español está compuesta por diferentes  tipos de variedades:
 <br>-distnintos [dialectos] (http://es.wikipedia.org/wiki/Dialectos_del_castellano_en_Espa%C3%B1a) regionales</br>
 <br>-distintos [socilolectos]( http://es.wikipedia.org/wiki/Sociolecto)</br>
-<br>que reflejan las peculiaridares socialesde los hablantes, distintos registros a las necesidades que importen las diversas situaciones comunicativas en que nos vemos diariamente involucrados.Un tipo de variedad que amerita espaecial atención, por las acitudes que genera y por las implicancias sociales que tiene, es la [lengua estandár.]( http://es.wikipedia.org/wiki/Lengua_est%C3%A1ndar)La lengua estándar adquiere prestigio y se importe sobre las demás variedades como lengua de la enseñanza, del gobierno y de las situaciones formales en general. El prestigio asociado a las clases sociales más altas, se transfiere a los usos lingüísticos. 
+<br>que reflejan las peculiaridares sociales de los hablantes, distintos registros a las necesidades que importen las diversas situaciones comunicativas en que nos vemos diariamente involucrados.Un tipo de variedad que amerita especial atención, por las actiudes que genera y por las implicaciones sociales que tiene, es la [lengua estandár.]( http://es.wikipedia.org/wiki/Lengua_est%C3%A1ndar)La lengua estándar adquiere prestigio y su importe sobre las demás variedades como lengua de la enseñanza, del gobierno y de las situaciones formales en general. El prestigio asociado a las clases sociales más altas, se transfiere a los usos lingüísticos. 
