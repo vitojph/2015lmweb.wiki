@@ -8,7 +8,7 @@ __TOC__
 
 ==Lingüístca==
 La lingüística (Del francés <sup>linguistique</sup>, y este de linguiste, lingüista) es el estudio científico tanto de la estructura de las lenguas naturales y de aspectos relacionados con ellas como de su evolución histórica, de su estructura interna y del conocimiento que los hablantes poseen de su propia lengua. 
-===Escuelas lingüísticas===
+===Corrientes lingüísticas===
 
 *Estructuralismo
 ::::Para saber más acerca del <u>estructuralismo</u>, puedes visitar la siguiente [http://es.wikipedia.org/wiki/Estructuralismo_%28ling%C3%BC%C3%ADstica%29 página]
@@ -21,6 +21,8 @@ Avram Noam Chomsky (Filadelfia, Estados Unidos, 7 de diciembre de 1928) es un li
 [[http://www.justsaygnome.net/uploads/2/6/1/3/2613300/8376357.jpg|frame|alt=Noam Chomsky con su gnome Chomsky :smile_cat:]]
 
 *Cognitivismo
+
+[[http://upload.wikimedia.org/wikipedia/commons/d/dd/Cognitive_Science_Hexagon.svg|link=http://es.wikipedia.org/wiki/Ciencia_cognitiva]]
 
 ==Filología==
 ;Definición
