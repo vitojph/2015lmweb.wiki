@@ -1,0 +1,32 @@
+= Google X = 
+
+'''Google X''' es una división semisecreta de Google dedicada al estudio de los avances tecnológicos. Esta división está supervisada por [http://es.wikipedia.org/wiki/Sergu%C3%A9i_Brin Sergey Brin], uno de los cofundadores de Google.
+
+[[http://www.fandroides.com/wp-content/uploads/2014/10/googlex_tv.png]]
+
+== Campus ==
+
+Un reportero del [http://en.wikipedia.org/wiki/Bloomberg_Businessweek Bloomberg Businessweek] visitó el campus en el que se desarrolla el programa '''Google X''' y lo describió como "dos edificios normales de dos pisos de ladrillo rojo a media milla del campus principal. Hay una burbujeante fuente y filas de bicicletas corporativas que los empleados usan para ir al campus principal".
+
+== Proyectos ==
+
+A mediados de 2014, Google reveló que tenía 8 proyectos en desarrollo en su división '''Google X''':
+* El coche autónomo.
+* Project Wing: Un sistema de reparto a través de drones.
+* Google Glass.
+* Lentillas que monitorizan la glucosa que hay en las lágrimas.
+* Project Loon: Un sistema que proporciona acceso a internet por medio de globos en la estratosfera.
+* Una cuchara que cancela los temblores producidos por el Parkinson.
+* Una red neuronal artificial para el reconocimiento del discurso.
+* El internet de las cosas.
+
+=== Project Glass ===
+
+El proyecto [http://es.wikipedia.org/wiki/Google_Glass Google Glass] es un programa para desarrollar un dispositivo de realidad aumentada. La intención del Project Glass es crear un dispositivo en el que no intervengan las manos que proporcione información útil a la mayor parte de los usuarios de smartphones a través de una interacción con internet gracias al lenguaje natural.
+[[http://images.thecarconnection.com/hug/google-glass_100453705_h.jpg]]
+
+=== Project Loon ===
+
+El [http://es.wikipedia.org/wiki/Project_Loon Project Loon] es un proyecto cuya intención es la de proveer de acceso a internet a todo el mundo a través de una red de globos que flotan en la estratosfera que incorporan routers inalámbricos conectados a internet.
+[[http://gogeeknow.com/wp-content/uploads/2015/01/Project-Loon-from-Google-006.jpg]]
+ 
