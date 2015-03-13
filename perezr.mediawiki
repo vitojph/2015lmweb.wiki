@@ -6,17 +6,17 @@
 *Baden-Wurtemberg 
 *Baviera 	
 *Berlín 		
-Brandeburgo 	
-Bremen 
-Hamburgo 	
-Hesse 	
-Mecklemburgo-Pomerania Occidental 	
-Baja Sajonia 	
-Renania del Norte-Westfalia 	
-Renania-Palatinado 	
-Sarre 	
-Sajonia 	
-Sajonia-Anhalt 
-Schleswig-Holstein 	
-Turingia
+*Brandeburgo 	
+*Bremen 
+*Hamburgo 	
+*Hesse 	
+*Mecklemburgo-Pomerania Occidental 	
+*Baja Sajonia 	
+*Renania del Norte-Westfalia 	
+*Renania-Palatinado 	
+*Sarre 	
+*Sajonia 	
+*Sajonia-Anhalt 
+*Schleswig-Holstein 	
+*Turingia
 
