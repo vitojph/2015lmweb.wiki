@@ -1,33 +1,47 @@
 =Lingüística vs Filología= 
 
 
-''A menudo, a los estudiantes de <code>lingüística</code>, la gente ajena al estudio de idiomas nos llama filólogos y yo, al menos, estoy muy cansada de repetir siempre que '''no es lo mismo''.'''
-
-Esto es un borrador
-
+''Creo que nos ha pasado a todos, cuando alguien nos preguntaba qué estudiabamos, al responder "Lingüística", se quedaban con esta cara " :open_mouth: " sin entender '''de qué trata'''. Lo más facil era decir "El estudio de las lenguas" y la siguiente frase que escuchabas era "Ahhh, filología". A mí al menos eso me enfada mucho, porque la lingüística y la filología sabemos que '''no son lo mismo.'''''
+-----------------
 __TOC__ 
---------------------------------------------
+-----------------
 
 ==Lingüístca==
-:ñkklgkigk.giggotghjfyfh
-::ojohoighuiguñugfvyfcvkyvblvl
+La lingüística (Del francés <sup>linguistique</sup>, y este de linguiste, lingüista) es el estudio científico tanto de la estructura de las lenguas naturales y de aspectos relacionados con ellas como de su evolución histórica, de su estructura interna y del conocimiento que los hablantes poseen de su propia lengua. 
+===Escuelas lingüísticas===
+
+*Estructuralismo
+::::Para saber más acerca del <u>estructuralismo</u>, puedes visitar la siguiente [http://es.wikipedia.org/wiki/Estructuralismo_%28ling%C3%BC%C3%ADstica%29 página]
+*Generativismo
+**Chomsky
+<blockquote>
+Avram Noam Chomsky (Filadelfia, Estados Unidos, 7 de diciembre de 1928) es un lingüista, filósofo y activista estadounidense. Es profesor emérito de Lingüística en el Instituto Tecnológico de Massachusetts (MIT) y una de las figuras más destacadas de la lingüística del siglo XX, gracias a sus trabajos en teoría lingüística y ciencia cognitiva. Es, asimismo, reconocido por su activismo político, caracterizado por una fuerte crítica del capitalismo contemporáneo y de la política exterior de los Estados Unidos. Se ha definido políticamente a sí mismo como un anarquista o socialista libertario. Ha sido señalado por el New York Times como "el más importante de los pensadores contemporáneos"
+</blockquote>
+
+[[http://www.justsaygnome.net/uploads/2/6/1/3/2613300/8376357.jpg|frame|alt=Noam Chomsky con su gnome Chomsky :smile_cat:]]
+
+*Cognitivismo
 
 ==Filología==
+;Definición
+: La filología (del latín <sub>philologĭa</sub>, y éste del griego <sub> φιλολογία</sub> philología, ‘amor o interés por las palabras’) es estudio de los textos escritos, a través de los que se intenta reconstruir, lo más fielmente posible, el sentido original de los mismos con el respaldo de la cultura que en ellos subyace.
 
-hola
-
-hola
-
-===Wiki===
-
-<blockquote>
-jfuigghiluguigufyucvhyuydftyghjvuvjuvjuvuvlvutyufduyddduuuuuuuuuuuuuuuuuuuuuuuuuuuuuuucxstgdjcghhvhyfytftyctxdtdrdhhchctyfhcvjfyyf
-</blockquote>
-====Literatura====
+: Desde mi punto de vista, la filología se compone del estudio de una cultura a través de sus textos escritos, por lo cual es una disciplina que abarcaría las siguientes materias:
+#[[Lingüística|https://github.com/vitojph/2015lmweb/wiki/FrolovaA-%28wiki-markup%29/#Lingstca]]
+#Histora
+#Literatura
+##Filología Clásica: <code> extracto de La Odisea en griego clásico </code>
 <poem>
-In Xanadu did Kubla Khan
-A bigstately pleasure-dome decree:
-Where Alph, the sacred river, ran
-Through caverns measureless to man
-Down to a sunless sea.
+ἄνδρα μοι ἔννεπε, μοῦσα, πολύτροπον, ὃς μάλα πολλὰ
+πλάγχθη, ἐπεὶ Τροίης ἱερὸν πτολίεθρον ἔπερσεν:
+πολλῶν δ᾽ ἀνθρώπων ἴδεν ἄστεα καὶ νόον ἔγνω,
+πολλὰ δ᾽ ὅ γ᾽ ἐν πόντῳ πάθεν ἄλγεα ὃν κατὰ θυμόν,
+ἀρνύμενος ἥν τε ψυχὴν καὶ νόστον ἑταίρων.
+ἀλλ᾽ οὐδ᾽ ὣς ἑτάρους ἐρρύσατο, ἱέμενός περ:
+αὐτῶν γὰρ σφετέρῃσιν ἀτασθαλίῃσιν ὄλοντο,
+νήπιοι, οἳ κατὰ βοῦς Ὑπερίονος Ἠελίοιο
+ἤσθιον: αὐτὰρ ὁ τοῖσιν ἀφείλετο νόστιμον ἦμαρ.
+τῶν ἁμόθεν γε, θεά, θύγατερ Διός, εἰπὲ καὶ ἡμῖν.
 </poem>
+
+
