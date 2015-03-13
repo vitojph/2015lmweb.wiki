@@ -1,4 +1,4 @@
-_=<font color="#4682B4">'''LINGUÍSTICA VISUAL--'''</font>=
+=<font color="#4682B4">'''LINGUÍSTICA VISUAL--'''</font>=
 <div style="text-align: right; direction: ltr; margin-left: 1em;"><font color="#B0C4DE">'''--cuando una frase vale mil imágenes'''</font></div>
 
 Algunas veces las tareas se hacen pesadas y uno quiere divertirse. ¿Se puede divertir con lo que más nos apasiona (que obviamente es la lingüística, no el ''Atleti'' ni el ''Breaking Bad'')? ¡Pues claro! Ahora os enseño lo que hago yo.
@@ -45,18 +45,29 @@ Si no conocéis Linguist Llama, igual deberíais cerrar el tocho de Chomsky por 
 |-
 | Ain't no party like a fricative party.
 'Cuz a fricative party don't stop.
-| row 1, cell 2
+| No hay fiesta como la fricativa
+Porque nunca para.
 |-
-| row 2, cell 1
-| row 2, cell 2
+| Allomorphs
+There can only be one...
+| Alomorfos
+Sólo puede quedar uno...
 |-
-| row 3, cell 1
-| row 3, cell 2
+| When your favourite superhero is
+:::::Schwaman
+| Cuando tu superhéroe favorito es
+:::::Schwamán
 |-
-| row 4, cell 1
-| row 4, cell 2
+| Do not touch morpheme with bare hands.
+Risk of inflection.
+| No tocar al morfema con las manos desnudas.
+Riesgo de inflexión.
 |-
-| row 5, cell 1
-| row 5, cell 2
+| Ever hear of Chomsky?
+Nope, I don´t Noam...
+| Has oído hablar de Chomsky?
+Noam lo sé...
 |}
-[https://www.google.es/ '''Googlead'''] y encontraréis muchas más viñetas con este animal andino tan culto y un poco gafapasta.
+
+Es cierto que suena mucho mejor en inglés e incluso hay cosas intraducibles, ¡así que ya es hora de ponerse las pilas y aprender '''/ˈɪŋɡlɪʃ/'''!
+https://www.google.es/ '''Googlead'''] y encontraréis muchas más viñetas con este animal andino tan culto y un poco gafapasta.
