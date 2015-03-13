@@ -1,26 +1,26 @@
 =<font color="#4682B4">'''LINGUÍSTICA VISUAL--'''</font>=
 <div style="text-align: right; direction: ltr; margin-left: 1em;"><font color="#B0C4DE">'''--cuando una frase vale mil imágenes'''</font></div>
 
-Algunas veces las tareas se hacen pesadas y uno quiere divertirse. ¿Se puede divertir con lo que más nos apasiona (que obviamente es la lingüística, no el ''Atleti'' ni el ''Breaking Bad'')? ¡Pues claro! Ahora os enseño lo que hago yo.
+Algunas veces las tareas se hacen pesadas y uno quiere divertirse. ¿Se puede divertir con lo que más nos apasiona (que obviamente es la lingüística, no el ''Atleti'' ni ''Breaking Bad'')? ¡Pues claro! Ahora os enseño lo que hago yo.
 
 __TOC__ 
 
 ==Apreciando lo escrito==
 
-Como ya nos han clavado en la cabeza los profesores, la escritura es periférica a la producción lingüística. Aún así me siguen fascinando las diferente maneras de trazar nuestro pensamiento en papel, y si éste es lineal (ya sabemos cómo es el lenguaje...), mejor. Mi grafía favorita es la escritura antigua del idioma [http://es.wikipedia.org/wiki/Idioma_mongol '''mongol'''], que fue reemplazada por el alfabeto ruso adaptado durante la época soviética. Su principal curiosidad es que se escribe de arriba hacia abajo, de manera ininterrumpida (no cómo el chino, por ejemplo), y se basa en la transcripción fonética. 
+Como ya nos han clavado en la cabeza los profesores, la escritura es periférica a la producción lingüística. Aún así me siguen fascinando las diferente maneras de plasmar nuestro pensamiento en papel, y si éste es lineal (ya sabemos cómo es el lenguaje...), mejor. Mi grafía favorita es la escritura antigua del idioma [http://es.wikipedia.org/wiki/Idioma_mongol '''mongol'''], que fue reemplazada por el alfabeto ruso, adaptado durante la época soviética. Su principal curiosidad es que se escribe de arriba hacia abajo, de manera ininterrumpida (no como el chino, por ejemplo), y se basa en la transcripción fonética. 
 
-Confieso que, más que nada, me resulta estéticamente bonito (aún así, chicas, ¡no hace falta abusarlo para hacerse [https://en.wikipedia.org/w/index.php?title=Lower-back_tattoo&redirect=no '''un tramp stamp'''!]). Admirad:
+Confieso que, más que nada, me resulta estéticamente bonito (aún así, chicas, ¡no hace falta abusar de él para hacerse [https://en.wikipedia.org/w/index.php?title=Lower-back_tattoo&redirect=no '''un tramp stamp'''!]). Admirad:
 [[File:Smp_kalmyk.gif|frame|none]].
 
 ==Variedades de español==
 
 Me fascina la evolución del lenguaje. Es el rasgo humano que puede sufrir mayores cambios en plazos muy cortos, universalmente. Sólo del español hay decenas de dialectos, acentos y peculiaridades regionales. ¡Alucinante!
 
- [https://youtu.be/zAycVSYHbVQ Os recomiendo este video para que veáis lo variado que es el español!]
+ [https://youtu.be/zAycVSYHbVQ ¡Os recomiendo este video para que veáis lo variado que es el español!]
 
 ==Descifrando a Yoda==
 
-Puedo apostar que la mayoría de los amantes de {{H:title|Si eres fan no necesitas que te lo presente, y si no lo eres peor para ti|Yoda}}, el famoso personaje de ''Star Wars'', piensan que la sintaxis de su lenguaje es aleatoria. No exactamente. En realidad, para los creadores del personaje sería demasiado laborioso crear volúmenes de ejemplos del habla aleatorio, no configurado, por lo tanto simplemente se ha usado una sintaxis bastante común entre las lenguas del mundo, pero ajena a la estructura gramatical del inglés. El orden básico de palabras en inglés es Sujeto-Verbo-Objeto. Yoda habla en secuencias del tipo Tópico-Sujeto-Verbo. Este modelo, por ejemplo, es muy parecido al de coreano.
+Puedo apostar a que la mayoría de los amantes de {{H:title|Si eres fan no necesitas que te lo presente, y si no lo eres peor para ti|Yoda}}, el famoso personaje de ''Star Wars'', piensan que la sintaxis de su lenguaje es aleatoria. No exactamente. En realidad, para los creadores del personaje sería demasiado laborioso crear volúmenes de ejemplos del habla aleatorio, no configurado, por lo tanto simplemente se ha usado una sintaxis bastante común entre las lenguas del mundo, pero ajena a la estructura gramatical del inglés. El orden básico de palabras en inglés es Sujeto-Verbo-Objeto. Yoda habla en secuencias del tipo Tópico-Sujeto-Verbo. Este modelo, por ejemplo, es muy parecido al de coreano.
 
 ¡Que nadie se vuelva a atrever a dudar la sabiduría de Yoda! (Bueno, saber hablar no es ninguna locura de logro; ser un ''muñeco'' y saber hablar sí lo es.)
 
@@ -54,9 +54,9 @@ There can only be one...
 Sólo puede quedar uno...
 |-
 | When your favourite superhero is
-:::::Schwaman
+:::::::::Schwaman
 | Cuando tu superhéroe favorito es
-:::::Schwamán
+:::::::::Schwamán
 |-
 | Do not touch morpheme with bare hands.
 Risk of inflection.
@@ -70,4 +70,5 @@ Noam lo sé...
 |}
 
 Es cierto que suena mucho mejor en inglés e incluso hay cosas intraducibles, ¡así que ya es hora de ponerse las pilas y aprender '''/ˈɪŋɡlɪʃ/'''!
-https://www.google.es/ '''Googlead'''] y encontraréis muchas más viñetas con este animal andino tan culto y un poco gafapasta.
+
+[https://www.google.es/ '''Googlead'''] y encontraréis muchas más viñetas con este animal andino tan culto y un poco gafapasta.
