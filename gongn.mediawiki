@@ -1,7 +1,0 @@
-= Título de primer nivel =
-== Título de segundo nivel ==
-===== Título de quinto nivel =====
-
-
-El texto en negrita se encierra entre triples pares de apóstrofos:
-Este texto está en ’’’negrita’’’.
