@@ -5,8 +5,9 @@
 #Presentación
 #Motivos para reírse
 #Frases
-# Monólogos
-#Fin
+#Sonrisitas
+#Monólogos
+#Adiosito
 
 
 '''1.''' Hola me llamo  ''Carolina'' ,me puedes llamar ''Karol'', si eres un amargado me puedes no llamar,  y '''vamos a echarnos unos jajas'''.
