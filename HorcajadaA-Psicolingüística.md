@@ -1,0 +1,4 @@
+#¿Qué es la psicolingüística?#
+ La psicolingüística es la ciencia que se encarga de estudiar cómo los hablantes adquieres, comprenden, producen y pierden el lenguaje. Se trata de una disciplina relativamente nueva, ya que se puede fechar su nacimiento en 1951. En la actualidad,esta parte de la lingüística se ha desarrollado mucho.
+
+Es una disciplina científica que se nutre de los avanzes de otras muchas ciencias, con las que mantiene relaciones de contacto. El estudio psicológico de la facultad lingüística no puede llevarse a cabo sin tener en cuenta los conocimientos que aportan disciplinas como la Biología o la Neurología, puesto que el lenguaje ha sido considerado a menudo como un atributo biológico específico del ser humano. Además sin la ayuda de la neurología y la medicina, no se podrían estudiar lingüísticamente los trastornos del habla y la pérdida de la capacidad lingüística. 
