@@ -19,6 +19,25 @@ El campo de investigación que se encarga de estudiar las afasias es la _afasiol
 ## Tipos
 
 ### 1. Afasia de Broca
+Se produce por lesión en el área de Broca (parte inferior izquierda del cerebro) y áreas adyacentes. Se caracteriza por la casi imposibilidad para articular y el empleo de frases cortas (habla telegráfica), que son producidas con gran esfuerzo.
+
+La afasia de Broca, por lo tanto, se caracteriza por ser una afasia no fluida (o de tartamudeo). Por ejemplo, una persona con afasia de Broca puede decir, "caminar perro", pero en realidad está tratando de decir que sacará al perro de paseo. La misma oración también podría significar "¿usted saca al perro a caminar?", o "el perro salió caminando al patio", dependiendo de las circunstancias.
+
+También suelen estar alteradas la denominación, la lectura (alexia) y la escritura (agrafía).
+
+En la afasia de Broca la comprensión es mejor que la expresión, aunque ésta puede estar alterada en distintos grados. Debido a ello, los sujetos pueden ser conscientes de sus dificultades y frustrarse fácilmente por sus problemas de lenguaje. Suele acompañarse de paresia del hemicuerpo derecho.
+
+Resumiendo, los síntomas de una afasia de Broca son los siguientes:
+
+- el paciente habla poco y tiene conciencia de sus errores.
+- tiene problemas para encontrar las palabras deseadas.
+- su articulación es deficiente.
+- realiza grandes esfuerzos para acompasar la lengua, la faringe y la laringe.
+- las palabras que emite están deformadas, y se han eliminado de su discurso aquéllas más complicadas.
+- la gramática es de una enorme simplicidad, sobre todo en lo referente a elementos de enlace (preposiciones, conjunciones...).
+- el estilo, en general, es del tipo telegráfico.
+- la comprensión del lenguaje es casi normal.
+
 ### 2. Afasia de Wernicke
 ### 3. Afasia global
 ### 4. Afasia anómica
