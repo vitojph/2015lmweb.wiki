@@ -2,20 +2,24 @@
 ![Mi mente funciona bien... Solo me faltan las palabras](http://www.fundafasia.org/imagenes/e223137a0ffc8a4d856ea1b0dd2cc57b_3d820778713fc745e86b998f6c36c745.jpg)
 
 ## ¿Qué es?
-La afasia es el trastorno del lenguaje que surge cuando resulta dañada un área del cerebro que participa en el procesamiento del lenguaje, es decir, se produce un daño cerebral que afecta a la parte del cerebro encargada del lenguaje.
+La afasia es el __trastorno del lenguaje__ que surge cuando resulta dañada un área del cerebro que participa en el procesamiento del lenguaje, es decir, es un trastorno causado por lesiones en las partes del cerebro que controlan el lenguaje. Puede dificultar la lectura, la escritura y expresar lo que se desea decir.
 
-##Generalidades
-- El campo de investigación que se encarga de estudiar las afasias es la _afasiología_.
-- Por lo general, alguien que padece un trastorno del lenguaje se encuentra con problemas de expresión y comprensión en gramática y semántica, aunque también tiene dificultados de tipo pragmático, cognitivo o perceptivo.
+El campo de investigación que se encarga de estudiar las afasias es la _afasiología_.
 
 ## Causas
-- El cerebro depende por completo del ocígeno que aporta el torrente sanguíneo; las células cerebrales mueren si se las priva de oxígeno durante algunos minutos.
+- El cerebro depende por completo del oxígeno que aporta el torrente sanguíneo; las células cerebrales mueren si se las priva de oxígeno durante algunos minutos.
+- Es más común en los adultos que sufrieron un __derrame__. 
+- Otras causas pueden ser: 
+    1. Tumores cerebrales
+    2. Infecciones
+    3. Lesiones
+    4. Demencia. 
+- El tipo de problema que tenga y la gravedad dependerán de la parte del cerebro que sufrió el daño y de la gravedad del mismo.
 
 ## Tipos
-![Tipos y características](http://www.revistahospitalarias.org/imagenes/info_2007/189/tab%208_cogni%20demen.jpg)
 
-### Afasia de Broca
-### Afasia de Wernicke
-### Afasia global
-### Afasia anómica
+### 1. Afasia de Broca
+### 2. Afasia de Wernicke
+### 3. Afasia global
+### 4. Afasia anómica
 ## Otros síntomas
