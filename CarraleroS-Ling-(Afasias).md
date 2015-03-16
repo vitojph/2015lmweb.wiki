@@ -1,6 +1,10 @@
 # Trastornos del lenguaje: Afasias
 ![Mi mente funciona bien... Solo me faltan las palabras](http://www.fundafasia.org/imagenes/e223137a0ffc8a4d856ea1b0dd2cc57b_3d820778713fc745e86b998f6c36c745.jpg)
 
+A pesar de la imposibilidad que tienen algunas personas de comunicarse adecuadamente, lo dice Paulo Coelho:
+
+> Hay en el mundo un lenguaje que todos comprenden: es el lenguaje del entusiasmo, de las cosas hechas con amor y con voluntad, en busca de aquello que se desea o en lo que se cree.
+
 ## ¿Qué es?
 La afasia es el __trastorno del lenguaje__ que surge cuando resulta dañada un área del cerebro que participa en el procesamiento del lenguaje, es decir, es un trastorno causado por lesiones en las partes del cerebro que controlan el lenguaje. Puede dificultar la lectura, la escritura y expresar lo que se desea decir.
 
@@ -43,7 +47,7 @@ Resumiendo, los síntomas de una afasia de Broca son los siguientes:
 
 Un ejemplo escrito sobre una persona con afasia de Broca o afasia expresiva sería el siguiente:
 
-`Oh, hemiplejia, oh, fulgurante, oh, Hospital Pasteur, Niza, Niza. Oh, Doctor Dupont, oh, oh, exámenes, finalmente exámenes, oh, finalmente, oh, un coma oh, un poquito. Oh, un mes, oh, pabellón.`
+`Oh, hemiplejia, oh, *fulgurente, oh, Hospital Pasteur, Niza, Niza. Oh, Doctor Dupont, oh, oh, exámenes, finalmente exámenes, oh, finalmente, oh, un coma oh, un poquito. Oh, un mes, oh, pabellón.`
 
 Y un ejemplo de una persona hablando con este tipo de afasia lo podéis encontrar haciendo click en el siguiente enlace: <https://www.youtube.com/watch?v=xrTP_6iaq0s>
 
