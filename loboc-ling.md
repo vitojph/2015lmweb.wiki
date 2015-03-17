@@ -12,7 +12,7 @@ El desarrollo de la lingüística aplicada se dio especialmente durante el siglo
 
 La lingüística aplicada es una rama de la lingüística cuya meta es la aplicación de las teorías, métodos y conocimientos propios de la [lingüística](http://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica) a la resolución de problemas diversos en los que está implicado *el uso de la lengua*; en otros términos, se interesa por las aplicaciones de la lingüística en otras áreas de la experiencia humana. Debido a que las esferas que entrañan el uso de la lengua son múltiples y muy variadas, la lingüística aplicada comprende de hecho disciplinas diversas, la mayoría de las cuales se constituyen como campos interdisciplinares del saber.
 
-## História
+## Historia
 
 La Rama Linguistica como disciplina, es un campo que se desarrolló especialmente a lo largo del siglo XX en el contexto de países de habla inglesa como Estados Unidos, Gran Bretaña y Australia, especialmente a partir de la necesidad de enseñar inglés a extranjeros.
 
