@@ -3,7 +3,7 @@
 **La lingüística** es una disciplina cuyo **objeto de estudio** es el **lenguaje humano**. Se trata de una **ciencia teórica** dado que formula explicaciones diseñadas para justificar los fenómenos del **lenguaje**, esto es, el diseño de teorías sobre algunos aspectos del lenguaje y una teoría general del mismo. 
 Cabe observar que la lingüística no es solo un saber teórico, es además una **ciencia empírica** que realiza observaciones detalladas sobre las lenguas, en especial para confirmar o refutar afirmaciones de tipo general. En este sentido, el **lingüista** como **científico**, habrá de aceptar el lenguaje tal como se observa y a partir de su observación, explicar cómo es. Su función es no es ni la de evitar el "deterioro" de la lengua ni mucho menos procurar una "mejoría". En efecto, no se trata de una ciencia prescriptiva, sino descriptiva. 
 
-! (http://comunicacion.idoneos.com/linguistica/resources/ling200.jpg) 
+![](http://comunicacion.idoneos.com/linguistica/resources/ling200.jpg) 
 ## La naturaleza del lenguaje humano. 
 
 El término **lenguaje** en sentido amplio se aplica a diferentes **sistemas de comunicación**. 
@@ -29,6 +29,8 @@ El **lenguaje** existe en el cerebro en sociedad, consecuentemente, los **univer
 Así, dicha facultad se relaciona con todas las capacidades sensorio-motrices y cognitivas. 
 Por lo tanto, **la adquisición del lenguaje se da a través de la imitación, la asociación y la inducción, de modo que la teoría del aprendizaje subyacente resulta innecesaria**. 
 
-!(http://nuevocurriculoycompetencias.wikispaces.com/file/view/juventud-y-lenguas.jpg/52135833/juventud-y-lenguas.jpg)
+![](http://nuevocurriculoycompetencias.wikispaces.com/file/view/juventud-y-lenguas.jpg/52135833/juventud-y-lenguas.jpg)
+
+
 ###### Bibliografía: 
 (http://comunicacion.idoneos.com/linguistica/)
