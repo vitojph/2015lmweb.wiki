@@ -23,7 +23,7 @@ ___Artículo principal___: [Familia de lenguas](http://es.wikipedia.org/wiki/Fam
 
 ## Distribución geográfica ##
 
- La distribución de las lenguas por continentes es muy desigual, [Asia](http://es.wikipedia.org/wiki/Asia) y [África](http://es.wikipedia.org/wiki/%C3%81frica) tienen cerca de *1900* lenguas cada uno por lo que cada uno de esos continentes contiene un *32%* de la diversidad lingüística total del planeta, mientras que [Europa](http://es.wikipedia.org/wiki/%C3%81frica) tiene sólo un *3%* de las lenguas del planeta, siendo el continente con menor diversidad lingüística. En América existen alrededor de 900 lenguas indígenas (*15%* de las lenguas del planeta) y en Oceanía y las regiones adyacentes unas *1100* (*18%*).
+ La distribución de las lenguas por continentes es muy desigual, [Asia](http://es.wikipedia.org/wiki/Asia) y [África](http://es.wikipedia.org/wiki/%C3%81frica) tienen cerca de *1900* lenguas cada uno por lo que cada uno de esos continentes contiene un *32%* de la diversidad lingüística total del planeta, mientras que [Europa](http://es.wikipedia.org/wiki/%C3%81frica) tiene sólo un *3%* de las lenguas del planeta, siendo el continente con menor diversidad lingüística. En América existen alrededor de *900* lenguas indígenas (*15%* de las lenguas del planeta) y en Oceanía y las regiones adyacentes unas *1100* (*18%*).
 
  La región lingüísticamente más diversa del planeta es [Nueva Guinea](http://es.wikipedia.org/wiki/Nueva_Guinea) y la menos diversa es Europa. En la primera región hasta el siglo XX poco no existió ninguna entidad estatal, mientras que en Europa la existencia desde antiguo de grandes estados restringió la diversidad cultural produciéndose un efecto uniformizador en la diversidad lingüística importante.
 
