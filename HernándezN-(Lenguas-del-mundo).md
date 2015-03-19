@@ -52,15 +52,11 @@ Cáucaso	Tres familias. La lengua caucásica más hablada es el georgiano.
 En este tipo de lenguas no se ha podido encontrar parentesco común con alguna familia de lenguas. Varios ejemplos son el vasco, el íbero y el etrusco.
 
 ###Clasificación de base morfológica
-Este tipo de clasificación fue propuesta por los alemanes A.W Schelgel y W. Von Humboldt y está basada en las características morfológicas de las lenguas estudiadas:
-- Lenguas analíticas: también llamadas lenguas aislantes. En estas lenguas cada palabra es un morfema.El chino es un ejemplo de este tipo.
-- Lenguas sintéticas: añaden a la raíz elementos con funciones morfológicas, de modo que tienen raíces y afijos. En este grupo podemos encontrar lenguas aglutinantes, polisintéticas y fléxivas.
+Este tipo de clasificación fue propuesta por los alemanes (http://es.wikipedia.org/wiki/August_Wilhelm_von_Schlegel) (A.W Schelgel) y W. Von Humboldt y está basada en las características morfológicas de las lenguas estudiadas:
+- __Lenguas analíticas:__ también llamadas lenguas aislantes. En estas lenguas cada palabra es un morfema. El chino es un ejemplo de este tipo.
+- __Lenguas sintéticas:__ añaden a la raíz elementos con funciones morfológicas, de modo que tienen raíces y afijos. En este grupo podemos encontrar lenguas aglutinantes, polisintéticas y fléxivas.
+    1. __Lenguas aglutinantes:__ los morfemas se encadenan por yuxtaposición, es decir, se forman uniendo monemas independientes. Ejemplo: el turco. 
 
-\1. Lenguas aglutinantes: 
-Los morfemas se encadenan por yuxtaposición, es decir, se forman uniendo monemas independientes. Ejemplo: el turco. 
+    2. __Lenguas polisintéticas:__ las palabras equivalen a oraciones, los morfemas expresan relaciones morfosintácticas. Un ejemplo típico son las lenguas esquimales. 
 
-\2. Lenguas polisintéticas: 
-Las palabras equivalen a oraciones, los morfemas expresan relaciones morfosintácticas. Un ejemplo típico son las lenguas esquimales. 
-
-\3. Lenguas fléxivas:
-Los morfemas se unen por fusión.Ejemplos de estas lenguas son el español, el griego, el latín, el árabe.
+    3. __Lenguas fléxivas:__ los morfemas se unen por fusión. Ejemplos de estas lenguas son el español, el griego, el latín, el árabe.
