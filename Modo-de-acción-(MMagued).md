@@ -16,3 +16,14 @@ Pone en relación la acción del verbo con la temporalidad, si necesita finaliza
 ## Ilustración gráfica
 
 ![Mirad qué chulo](http://4.bp.blogspot.com/-ZAcOhLZ58MA/UAmZcyxFdjI/AAAAAAAAAFs/68nspvbcoZ4/s1600/Example+02.JPG)
+
+## Ilustración con tablas
+
+| Tipo de verbo  | Rasgo durativo | Rasgo télico |          
+| ------------- | ------------- |----------------|           
+| **Estado**        |       -       |        +       |     
+| **Actividad**     |       +       |        -       |      
+| **Realización**   |       +       |        -       |
+| **Logro**         |       +       |        +       |
+
+
