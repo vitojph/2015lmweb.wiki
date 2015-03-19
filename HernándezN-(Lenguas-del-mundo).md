@@ -55,9 +55,12 @@ En este tipo de lenguas no se ha podido encontrar parentesco común con alguna f
 Este tipo de clasificación fue propuesta por los alemanes A.W Schelgel y W. Von Humboldt y está basada en las características morfológicas de las lenguas estudiadas:
 - Lenguas analíticas: también llamadas lenguas aislantes. En estas lenguas cada palabra es un morfema.El chino es un ejemplo de este tipo.
 - Lenguas sintéticas: añaden a la raíz elementos con funciones morfológicas, de modo que tienen raíces y afijos. En este grupo podemos encontrar lenguas aglutinantes, polisintéticas y fléxivas.
-1. Lenguas aglutinantes: 
+
+\1. Lenguas aglutinantes: 
 Los morfemas se encadenan por yuxtaposición, es decir, se forman uniendo monemas independientes. Ejemplo: el turco. 
-2. Lenguas polisintéticas: 
+
+\2. Lenguas polisintéticas: 
 Las palabras equivalen a oraciones, los morfemas expresan relaciones morfosintácticas. Un ejemplo típico son las lenguas esquimales. 
-3. Lenguas fléxivas:
+
+\3. Lenguas fléxivas:
 Los morfemas se unen por fusión.Ejemplos de estas lenguas son el español, el griego, el latín, el árabe.
