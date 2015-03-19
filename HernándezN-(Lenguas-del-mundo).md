@@ -35,10 +35,10 @@ Son el húngaro, finés, estonio, lenguas sami o laponas y algunas lenguas de Ru
 Esta familia se expande de turquía a Siberia. Son lenguas túrquicas (turco, kazakh...), lenguas mongólicas (mongol...), lenguas tungusias (manchú...), algunas propuestas incluyen también el japonés y el coreano.
 
 #####Drávida
-En el sur de India. Se encuentran el tamil, malayalam, kannada y tegulu.
+Ubicadas en el sur de India. Forman parte de esta familia el tamil, malayalam, kannada y tegulu.
 
 #####Tai-Kadai
-Son lenguas como el Tai y lao. Localizadas en el sureste de Asia.
+Están localizadas en el sureste de Asia. Ejemplos: el tai y el lao 
 
 #####Austroasiática
 Sureste de Asia	Vietnamita. Son lenguas austroasiáticas el khmer o camboyano.
