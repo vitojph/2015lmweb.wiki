@@ -61,6 +61,6 @@ Este tipo de clasificación fue propuesta por los alemanes [A.W Schelgel](http:/
 - __Lenguas sintéticas:__ añaden a la raíz elementos con funciones morfológicas, de modo que tienen raíces y afijos. En este grupo podemos encontrar lenguas aglutinantes, polisintéticas y flexivas.
     1. __Lenguas aglutinantes:__ los morfemas se encadenan por yuxtaposición, es decir, se forman uniendo monemas independientes. Ejemplo: el turco. 
 
-    2. __Lenguas polisintéticas:__ las palabras equivalen a oraciones, los morfemas expresan relaciones morfosintácticas. Un ejemplo típico son las lenguas esquimales. 
+    2. __Lenguas polisintéticas:__ las palabras equivalen a oraciones y los morfemas expresan relaciones morfosintácticas. Un ejemplo típico son las lenguas esquimales. 
 
     3. __Lenguas flexivas:__ los morfemas se unen por fusión. Ejemplos de estas lenguas son el español, el griego, el latín y el árabe.
