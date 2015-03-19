@@ -1,5 +1,6 @@
 # ¿Cómo surgió el lenguaje?
 
+
 ***
 
 ### En el idioma está el árbol genealógico de una nación...
@@ -50,9 +51,9 @@ El origen del lenguaje en la especie humana ha sido un tema debatido por varios 
 ###Las hipótesis más relevantes: 
 
 
- * <u>La hipótesis del origen divino</u>.
+ + <u>La hipótesis del origen divino</u>.
 
-En la que el lenguaje lo otorgó Dios,ya sea como en el cristianismo que creo a Adán y “formó a todos los animales del campo, las aves del cielo y las llevó ante el hombre para ver cómo los llamaba, y para que cada ser viviente tuviese el nombre que el hombre le diera” Génesis 2,19 ;o como en la Tradición hindú, donde el lenguaje viene de la Diosa Sarasvati,esposa de Brahma,creador del Universo... Destacable es el acontecimiento de `La torre de Babel`,donde Dios confundió el lenguaje de todo el mundo.
+En la que el lenguaje lo otorgó Dios,ya sea como en el cristianismo que creo a Adán y “formó a todos los animales del campo, las aves del cielo y las llevó ante el hombre para ver cómo los llamaba, y para que cada ser viviente tuviese el nombre que el hombre le diera” `Génesis 2,19` ;o como en la Tradición hindú, donde el lenguaje viene de la Diosa Sarasvati,esposa de Brahma,creador del Universo... Destacable es el acontecimiento de [La Torre de Babel](http://es.wikipedia.org/wiki/Torre_de_Babel),donde Dios confundió el lenguaje de todo el mundo.
 
 
  *  <u>La hipótesis de los sonidos naturales</u>.
