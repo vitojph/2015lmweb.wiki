@@ -3,7 +3,8 @@
 
 ***
 
-### En el idioma está el árbol genealógico de una nación...
+### _"En el idioma está el árbol genealógico de una nación"_.            
+ _Samuel Johnson_
 
 ***
 
@@ -76,21 +77,17 @@ Defiende el carácter innato del lenguaje ,afirmando que la especie humana está
 El punto de partida de la hipótesis es la idea de que es imposible sostener que aprender a hablar es igual a interiorizar hábitos o habilidades aprendidos del marco cultural. Entre los distintos argumentos que maneja el innatismo lingüístico se encuentran:
 
 
-   -La contradicción que parece existir entre la madurez intelectual de los individuos y la dificultad que comporta el aprendizaje de nuevas lenguas.
+     -La contradicción que parece existir entre la madurez intelectual de los individuos y la dificultad que comporta el aprendizaje de nuevas lenguas.
 
+     -La asimetría entre los procesos de adquisición de la lengua nativa y las no nativas.
 
-  -La asimetría entre los procesos de adquisición de la lengua nativa y las no nativas.
+     -La regularidad de las fases y velocidad con que se adquiere la primera lengua, independientemente de la cantidad y calidad de los datos de los que disponga el niño.
 
+     -La existencia de un sustrato neural especializado en las tareas del lenguaje.
 
-  -La regularidad de las fases y velocidad con que se adquiere la primera lengua, independientemente de la cantidad y calidad de los datos de los que disponga el niño.
+     -La independencia que, en general, muestran estas tareas lingüísticas respecto de otras capacidades cognitivas.
 
-   -La existencia de un sustrato neural especializado en las tareas del lenguaje.
-
-
-   -La independencia que, en general, muestran estas tareas lingüísticas respecto de otras capacidades cognitivas.
-
-
-  -La probable especificidad del lenguaje como rasgo de la especie humana.
+     -La probable especificidad del lenguaje como rasgo de la especie humana.
 
 
 
