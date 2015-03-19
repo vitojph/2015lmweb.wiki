@@ -1,13 +1,16 @@
 #Lenguas del mundo
-        [Imagen]
+![lenguas del mundo](http://1.bp.blogspot.com/-fJvqqQRSE54/Tdwstjdw6oI/AAAAAAAAABA/YT5jDT7bskw/s400/MUNDO.jpg)
+
+"Babel es tal vez una bendición misteriosa e inmensa. Las ventanas que abre una lengua dan a un paisaje único. Aprender nuevas lenguas es entrar en otros tantos mundos nuevos."
 ##Tipos de clasificación de las lenguas
 
 ###Clasificación filognética
 
 Este tipo de clasificación es histórica, se estudia la procedencia de estas.
 Las lenguas se agrupan por familias. Una familia de lenguas, es un conjunto de lenguas que tienen un parentesco común. Este parentesco se ha demostrado a través de la recurrencia de elementos léxicos y gramaticáles, así como de leyes de cambios fonéticos.
-         [Imagen]
+         
 ####Tipos de familias de lenguas
+![mapa de lenguas](https://upload.wikimedia.org/wikipedia/commons/e/ed/Primary_Human_Language_Families_Map.png)
 #####Indoeuropea
 En el área de Europa a India, hoy en día en todos los continentes.
 Más de 400 lenguas habladas por casi 3 billones de personas. Incluyen las lenguas romances (español, italiano, francés...), lenguas germánicas (inglés, alemán, sueco...), lenguas eslavas y bálticas (ruso, polaco...), lenguas indoarias (persa, hindi, kurdo, bengalí y otras muchas lenguas habladas desde Turquía hasta el norte de India) así como el griego y el armenio.
@@ -52,7 +55,7 @@ Cáucaso	Tres familias. La lengua caucásica más hablada es el georgiano.
 En este tipo de lenguas no se ha podido encontrar parentesco común con alguna familia de lenguas. Varios ejemplos son el vasco, el íbero y el etrusco.
 
 ###Clasificación de base morfológica
-Este tipo de clasificación fue propuesta por los alemanes (http://es.wikipedia.org/wiki/August_Wilhelm_von_Schlegel) (A.W Schelgel) y W. Von Humboldt y está basada en las características morfológicas de las lenguas estudiadas:
+Este tipo de clasificación fue propuesta por los alemanes [A.W Schelgel](http://es.wikipedia.org/wiki/August_Wilhelm_von_Schlegel) y [W. Von Humboldt](http://es.wikipedia.org/wiki/Wilhelm_von_Humboldt) y está basada en las características morfológicas de las lenguas estudiadas:
 - __Lenguas analíticas:__ también llamadas lenguas aislantes. En estas lenguas cada palabra es un morfema. El chino es un ejemplo de este tipo.
 - __Lenguas sintéticas:__ añaden a la raíz elementos con funciones morfológicas, de modo que tienen raíces y afijos. En este grupo podemos encontrar lenguas aglutinantes, polisintéticas y fléxivas.
     1. __Lenguas aglutinantes:__ los morfemas se encadenan por yuxtaposición, es decir, se forman uniendo monemas independientes. Ejemplo: el turco. 
