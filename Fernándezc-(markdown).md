@@ -1,4 +1,6 @@
+
 # ¿Cómo surgió el lenguaje?
+
 
 
 ***
@@ -6,6 +8,8 @@
 ### _"En el idioma está el árbol genealógico de una nación"_.            
  _Samuel Johnson_
 
+
+![](https://oldcivilizations.files.wordpress.com/2012/10/imagen27.jpg)
 ***
 
 
@@ -15,8 +19,6 @@
 #####4. Videos
 ===================================================================================================
 =======================================================================================================
-
-![](https://oldcivilizations.files.wordpress.com/2012/10/imagen27.jpg)
 
 
 ### Introducción:
