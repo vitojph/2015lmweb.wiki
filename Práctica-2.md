@@ -10,7 +10,7 @@ La lingüística forense se puede definir de forma muy general como la interfaz 
 
 - El ámbito del __lenguaje__ __probatorio__ __o__ __evidencial__ en general cubre el uso de pruebas lingüísticas en casos penales (comparación forense de voz que conduce a la identificación de hablantes, el análisis y la atribución de la autoría de textos escritos como notas de suicidio y otros) y casos civiles (detección de plagios y vulneración de los derechos de la propiedad intelectual; litigios de marcas y patentes; litigios de contratos; litigios por difamación; etiquetaje y alertas de productos comerciales), así como aspectos de dialectología, sociolingüística, semántica, pragmática y psicolingüística forenses para la elaboración de los perfiles lingüísticos de los posibles autores de textos orales o escritos.
 
-![http://www.fatecpe.com.br/wp-content/uploads/2014/12/Ensino-da-L%C3%ADngua-Portuguesa.jpg](ruta_a_la_imagen)
+![ruta_a_la_imagen](http://www.fatecpe.com.br/wp-content/uploads/2014/12/Ensino-da-L%C3%ADngua-Portuguesa.jpg)
 
 ##### Bibliografía
 
