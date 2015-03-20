@@ -16,3 +16,13 @@ La relación hiperónimo-hipónimo se realiza en diferentes categorías:
 
 - Nombres (*flor* / *rosa*)
 
+> Los nombres son la **categoría predilecta** para denominar realidades y permiten crear cadenas *jerárquicas* más largas.
+
+La hiponimia es una relación de **implicación**
+
+> **p** y **q**
+>> **p** implica **q**
+>>> si **p** entonces **q**
+>>>> si **p** son *flores* entonces **q** *margaritas*
+
+![Relación hipónimo-hiperónimo](https://ellapizrojo.files.wordpress.com/2013/03/4.jpg)
