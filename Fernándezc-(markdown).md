@@ -10,13 +10,11 @@
 
 
 ![](https://oldcivilizations.files.wordpress.com/2012/10/imagen27.jpg)
-***
 
 
-#####1. Introducción
-#####2. Tipos de orígenes
-#####3. Las diversas hipótesis
-#####4. Videos
+
+  _**La principal característica del ser humano es el lenguaje y por ende su cultura. La aparición del lenguaje nos permitió interactuar con nuestros semejantes de forma más efectiva.El lenguaje nos libera porque nos da la posibilidad de desplazarnos en el tiempo y el espacio.Las ideas de un ser viviente ya podían compartirse y recibir retroalimentación.Dicha interacción entre sistemas nerviosos se puede comparar con la interacción que existe hoy en día entre las computadoras del mundo a través de Internet. El lenguaje refleja nuestro hábitat, o sea, el contexto social en que nos tocó vivir.**_ 
+
 ===================================================================================================
 =======================================================================================================
 
