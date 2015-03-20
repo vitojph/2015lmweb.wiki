@@ -29,7 +29,7 @@ El origen del lenguaje en la especie humana ha sido un tema debatido por varios 
 ### Tipos de orígenes:
 
 
-*  **Monogénesis**(de mono: único, y de génesis: origen)
+*  **Monogénesis**(de _mono_: único, y de _génesis_: origen)
 
 
 
@@ -37,7 +37,7 @@ El origen del lenguaje en la especie humana ha sido un tema debatido por varios 
 
 
 
-*  **Poligénesis**(de poli: varios, y de génesis: origen)
+*  **Poligénesis**(de _poli_: varios, y de _génesis_: origen)
 
 
 
@@ -45,7 +45,7 @@ El origen del lenguaje en la especie humana ha sido un tema debatido por varios 
 
 
 
-  `¿De dónde surge tal diversidad?,¿Cuál es el origen de las lenguas?`
+_______________  `¿De dónde surge tal diversidad?,¿Cuál es el origen de las lenguas?`_______________
 
 
 
@@ -73,7 +73,7 @@ Los estudiosos evolucionistas concuerdan en que el lenguaje apareció por la nec
  * <u>La hipótesis del origen genético</u>.
 
 
-Defiende el carácter innato del lenguaje ,afirmando que la especie humana está predispuesta biológicamente para la adquisición de este.El representante más conocido e influyente de este planteamiento es el lingüista Noam Chomsky.
+Defiende el carácter innato del lenguaje ,afirmando que la especie humana está predispuesta biológicamente para la adquisición de este.El representante más conocido e influyente de este planteamiento es el lingüista [Noam Chomsky](http://es.wikipedia.org/wiki/Noam_Chomsky)
 El punto de partida de la hipótesis es la idea de que es imposible sostener que aprender a hablar es igual a interiorizar hábitos o habilidades aprendidos del marco cultural. Entre los distintos argumentos que maneja el innatismo lingüístico se encuentran:
 
 
