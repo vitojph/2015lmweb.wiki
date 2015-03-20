@@ -10,7 +10,11 @@ Desde su nacimiento, los niños van desarrollando esta capacidad _gradualmente_ 
 
 ![Motherese](http://farm4.static.flickr.com/3659/3300347903_31fa5e4495.jpg)
 
+
 ##1. Etapa prelingüística
+
+Denominada también como la etapa preverbal, comprende los primeros 10 a 12 meses de edad. Se caracteriza por la expresión buco-fonatoria que de por sí apenas tiene un valor comunicativo. Otros la consideran como la etapa del nivel fónico puro, debido a que el infante emite sólo sonidos onomatopéyicos.
+
 
 | **Edad** | **Actividad** | **Vocabulario** | **Ejemplos** |       
 | :------------- | :------------- |:----------------:|:----------------:|           
@@ -18,6 +22,7 @@ Desde su nacimiento, los niños van desarrollando esta capacidad _gradualmente_ 
 | 1-5 meses | Gorgoritos | Sonidos velares combinados con vocales | _[ku] [gi]_ |     
 | 5-10 meses | Balbuceo | Secuencias silábicas del tipo _C-V_ o _V-C_ |[![Babbling](http://www.aireon.com/images/youtube-icon.png)](https://youtu.be/IyV2j4BsEM8) | 
 | 10-12 meses | Secuencias polisilábicas y palabras imitadas (_"prelenguaje"_)| < 10 palabras | _ga-gui-to_ (gatito) _ga-gui-to_ (cachorro)| 
+
 
 ##2. Etapa lingüística
 
