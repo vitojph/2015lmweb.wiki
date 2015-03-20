@@ -35,7 +35,7 @@ Hay que señalar, además, que las niñas son las que empiezan a hablar un poco 
 
 | **Edad** | **Actividad** | **Vocabulario** | **Ejemplos** |       
 | :------------- | :------------- |:----------------:|:----------------:|           
-| 12-18 meses | Palabra única (enunciados [**holofrásticos**](https://es.wikipedia.org/wiki/Holofrase)) | Producción: 30-60 palabras, comprensión: >300| _chuchú_ (estamos yendo en tren) _mesa_ _vamollí_ (vamos allí)|      
-| 1-5 meses | Gorgoritos | Sonidos velares combinados con vocales | _[ku] [gi]_ |     
-| 5-10 meses | Balbuceo | Secuencias silábicas del tipo _C-V_ o _V-C_ |[![Babbling](http://www.aireon.com/images/youtube-icon.png)](https://youtu.be/IyV2j4BsEM8) | 
-| 10-12 meses | Secuencias polisilábicas y palabras imitadas (_"prelenguaje"_)| < 10 palabras | _ga-gui-to_ (gatito) _ga-gui-to_ (cachorro)| 
+| 12-18 meses | Palabra única (enunciados [**holofrásticos**](https://es.wikipedia.org/wiki/Holofrase)) | Producción: 30-50 palabras, comprensión: >300 palabras| _chuchú_ (estamos yendo en tren) _mesa_ _vamollí_ (vamos allí)|      
+| 18-24 meses | Frases de dos palabras | >50 palabras | _[ku] [gi]_ |     
+| 2-2,5 años | [**Habla telegráfica**](http://www.ehowenespanol.com/consiste-habla-telegrafica-ninos-info_536774/); más variación y mayor número de los constituyentes de frases, flexión gramatical | Cientos de palabras |EJEMPLO | 
+| >2,5 años | Secuencias con orden sintáctico, mejor pronunciación| Expansión del vocabulario muy rápida | _ga-gui-to_ (gatito) _ga-gui-to_ (cachorro)| 
