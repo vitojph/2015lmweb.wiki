@@ -5,8 +5,9 @@
 
 ***
 
-### _"En el idioma está el árbol genealógico de una nación"_.            
+### _"En el idioma está el árbol genealógico de una nación"_.           
  _Samuel Johnson_
+
 
 
 ![](https://oldcivilizations.files.wordpress.com/2012/10/imagen27.jpg)
@@ -112,5 +113,4 @@ Puedes curiosear en
 ***
 
 '_Sea como fuere,el lenguaje será tu acompañante de viaje desde la cuna hasta la sepultura y la herencia de tus descendientes._'
-
 
