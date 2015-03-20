@@ -36,6 +36,6 @@ Hay que señalar, además, que las niñas son las que empiezan a hablar un poco 
 | **Edad** | **Actividad** | **Vocabulario** | **Ejemplos** |       
 | :------------- | :------------- |:----------------:|:----------------:|           
 | 12-18 meses | Palabra única (enunciados [**holofrásticos**](https://es.wikipedia.org/wiki/Holofrase)) | Producción: 30-50 palabras, comprensión: >300 palabras| _chuchú_ (estamos yendo en tren) _mesa_ _vamollí_ (vamos allí)|      
-| 18-24 meses | Frases de dos palabras | >50 palabras | _[ku] [gi]_ |     
-| 2-2,5 años | [**Habla telegráfica**](http://www.ehowenespanol.com/consiste-habla-telegrafica-ninos-info_536774/); más variación y mayor número de los constituyentes de frases, flexión gramatical | Cientos de palabras |EJEMPLO | 
+| 18-24 meses | Frases de dos palabras | >50 palabras | _nene leche_ _perro ñamñam_ |     
+| 2-2,5 años | [**Habla telegráfica**](http://www.ehowenespanol.com/consiste-habla-telegrafica-ninos-info_536774/); más variación y mayor número de los constituyentes de frases, flexión gramatical | Cientos de palabras |[![Telegraphic](https://youtu.be/BiSDIkMic9s) | 
 | >2,5 años | Secuencias con orden sintáctico, mejor pronunciación| Expansión del vocabulario muy rápida | _ga-gui-to_ (gatito) _ga-gui-to_ (cachorro)| 
