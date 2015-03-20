@@ -32,3 +32,10 @@ Los lingüistas casi unívocamente resaltan que la línea entre el habla y el le
 >>  --[Madalena Cruz-Ferreira](http://linguistlist.org/people/personal/get-personal-page2.cfm?PersonID=8708)
 
 Hay que señalar, además, que las niñas son las que empiezan a hablar un poco antes que los niños. Por otro lado, aparte del sexo, tomando como referencia las peculiaridades individuales, un niño puede demorarse más que otros en una etapa y pasar rápidamente por otra, condicionando la aparición de la primera palabra en los niños en cronologías distintas.
+
+| **Edad** | **Actividad** | **Vocabulario** | **Ejemplos** |       
+| :------------- | :------------- |:----------------:|:----------------:|           
+| 12-18 meses | Palabra única (enunciados [**holofrásticos**](https://es.wikipedia.org/wiki/Holofrase)) | Producción: 30-60 palabras, comprensión: >300| _chuchú_ (estamos yendo en tren) _mesa_ _vamollí_ (vamos allí)|      
+| 1-5 meses | Gorgoritos | Sonidos velares combinados con vocales | _[ku] [gi]_ |     
+| 5-10 meses | Balbuceo | Secuencias silábicas del tipo _C-V_ o _V-C_ |[![Babbling](http://www.aireon.com/images/youtube-icon.png)](https://youtu.be/IyV2j4BsEM8) | 
+| 10-12 meses | Secuencias polisilábicas y palabras imitadas (_"prelenguaje"_)| < 10 palabras | _ga-gui-to_ (gatito) _ga-gui-to_ (cachorro)| 
