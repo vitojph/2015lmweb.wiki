@@ -13,6 +13,6 @@ Desde su nacimiento, los niños van desarrollando esta capacidad _gradualmente_ 
 | **Edad** | **Actividad** | **Vocabulario** | **Ejemplos** |       
 | :------------- | :------------- |:----------------:|:----------------:|           
 | 0-3 meses | Gritos no articulados | - | - |      
-| 1-4 meses | Gorgoritos | Sonidos velares combinados con vocales | [ku] [gi] |     
-| |       +       |        -       | - | 
+| 1-5 meses | Gorgoritos | Sonidos velares combinados con vocales | [ku] [gi] |     
+| 5-10 meses | Balbuceo | Secuencias del tipo C-V o V-C |![Video](https://youtu.be/IyV2j4BsEM8) | 
 | |       +       |        +       | - | 
