@@ -1,9 +1,9 @@
 #:baby::baby::baby: LENGUAJE INFANTIL ORAL :baby::baby::baby:
 ![Los niños hablan](http://www.chinadailyasia.com/attachement/jpg/site441/20140219/1392772058625_771.jpg)
 
-El lenguaje infantil en la literatura ha sido comparado a las lenguas _primitivas_ por su vocabulario reducido, variación fonemática pobre y supuesta simplicidad sintáctica. Esta aproximación, sin embargo, es errónea, y no sólo por su forma simplista y peyorativa de tratar culturas indígenas sino también por el hecho de que (y contrario a las llamadas lenguas _primitivas_), el habla infantil no está plenamente desarrollado en términos de **sistema** lingüístico complejo. Los sistemas lingüísticos humanos todos, sin excepciones, emplean el principio conocido como la [**doble articulación**](https://es.wikipedia.org/wiki/Articulaci%C3%B3n_ling%C3%BC%C3%ADstica) del lenguaje, que consiste en combinación de sonidos articulados (de producción voluntaria) en unidades mayores que poseen sentido conceptual.
+El lenguaje infantil en la literatura ha sido comparado a las lenguas _primitivas_ por su vocabulario reducido, variación fonemática pobre y supuesta simplicidad sintáctica. Esta aproximación, sin embargo, es errónea, y no sólo por su forma simplista y peyorativa de tratar culturas indígenas sino también por el hecho de que (y contrario a las llamadas lenguas _primitivas_), el habla infantil no está plenamente desarrollada en términos de **sistema** lingüístico complejo. Todos los sistemas lingüísticos humanos, sin excepciones, emplean el principio conocido como la [**doble articulación**](https://es.wikipedia.org/wiki/Articulaci%C3%B3n_ling%C3%BC%C3%ADstica) del lenguaje, que consiste en una combinación de sonidos articulados (de producción voluntaria) en unidades mayores que poseen sentido conceptual.
 
-Desde su nacimiento, los niños (considerados lingüísticamente _normales_) van desarrollando esta capacidad _gradualmente_ y dicho proceso puede ser dividido en dos etapas principales, en cuanto a su complejidad, voluntariedad y fluidez comunicativa :
+Desde su nacimiento, los niños (considerados lingüísticamente _normales_) van desarrollando esta capacidad _gradualmente_ y dicho proceso puede ser dividido en dos etapas principales, en cuanto a su complejidad, voluntariedad y fluidez comunicativa:
 
 1. etapa **prelingüística**
 2. etapa **lingüística**.
@@ -28,9 +28,9 @@ Denominada también como la etapa preverbal, comprende los primeros 10 a 12 mese
 
 Este período se inicia con la expresión de la **primera palabra**, a la que se le otorga una legítima importancia como el primer anuncio del lenguaje cargado de un propósito de comunicación.
 
-Sin embargo, no se puede decir con precisión cuándo comienza, cuándo este anuncio del lenguaje se precisa y confirma, cuándo se puede hablar de la "primera palabra". Por eso la fecha de su aparición está diversamente fijada, ya que los estudios al respecto se basan mayormente en las informaciones que dan los cuidadores. 
+Sin embargo, no se puede decir con precisión cuándo comienza, cuándo este anuncio del lenguaje se precisa y confirma, cuándo se puede hablar de la "primera palabra". Por eso la fecha de su aparición está diversamente fijada, ya que los estudios al respecto se basan primordialmente en las informaciones que dan los cuidadores. 
 
-Los lingüistas casi unívocamente resaltan que la línea entre el habla y el lenguaje existe:
+Los lingüistas, casi unívocamente, resaltan que la línea entre el habla y el lenguaje existe:
 
 >> Speech and language are two quite different things. Speech is a physical ability, whereas language is an intellectual one. (...) Since speech and language are independent abilities, emerging language does not reflect emerging speech in any straightforward way, or vice versa.
 
