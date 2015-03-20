@@ -28,7 +28,7 @@ Sin embargo, no se puede decir con precisión cuándo comienza, cuándo este anu
 Los lingüistas casi unívocamente resaltan que la línea entre el habla y el lenguaje existe:
 
 >> Speech and language are two quite different things. Speech is a physical ability, whereas language is an intellectual one. (...) Since speech and language are independent abilities, emerging language does not reflect emerging speech in any straightforward way, or vice versa.
->>  --Madalena Cruz-Ferreira
+
+>>  --[Madalena Cruz-Ferreira](http://linguistlist.org/people/personal/get-personal-page2.cfm?PersonID=8708)
 
 Hay que señalar, además, que las niñas son las que empiezan a hablar un poco antes que los niños. Por otro lado, aparte del sexo, tomando como referencia las peculiaridades individuales, un niño puede demorarse más que otros en una etapa y pasar rápidamente por otra, condicionando la aparición de la primera palabra en los niños en cronologías distintas.
-
