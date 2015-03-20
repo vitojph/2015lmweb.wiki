@@ -36,7 +36,7 @@ Los lingüistas, casi unívocamente, resaltan que la línea entre el habla y el 
 
 >>  --[Madalena Cruz-Ferreira](http://linguistlist.org/people/personal/get-personal-page2.cfm?PersonID=8708)
 
-Hay que señalar, además, que las niñas que empiezan a hablar un poco antes que los niños. Por otro lado, aparte del sexo, tomando como referencia las peculiaridades individuales, un niño puede demorarse más que otros en una etapa y pasar rápidamente por otra, condicionando la aparición de la primera palabra en los niños en cronologías distintas.
+Hay que señalar, además, que las niñas empiezan a hablar un poco antes que los niños. Por otro lado, aparte del sexo, tomando como referencia las peculiaridades individuales, un niño puede demorarse más que otros en una etapa y pasar rápidamente por otra, condicionando la aparición de la primera palabra en los niños en cronologías distintas.
 
 | **Edad** | **Actividad** | **Vocabulario** | **Ejemplos** |       
 | :------------- | :------------- |:----------------:|:----------------:|           
