@@ -24,7 +24,7 @@
 hablan en nuestro mundo. De esta cifra, una veintena puede considerarse importante 
 por su extensión y producción escrita. 
 El origen del lenguaje en la especie humana ha sido un tema debatido por varios eruditos a través de los siglos. A pesar de esto, no existe un consenso sobre su origen definitivo o su antigüedad. Uno de los problemas que dificulta el estudio de esta temática es la carencia de evidencia directa. A los filólogos, les causa intriga el hecho de que haya tantas lenguas, y son escépticos en cuanto a que hayan surgido de manera espontánea. Por eso, han surgido dos explicaciones básicas científicas.
-
+------------------------------------------------------------------------------------------------------------
 
 ### Tipos de orígenes:
 
@@ -43,9 +43,8 @@ El origen del lenguaje en la especie humana ha sido un tema debatido por varios 
 
  Contraria a la anterior. Dicta que, más o menos, en una forma simultánea, surgieron en distintos lugares, lenguas diferentes, que pudieron dar origen a las lenguas madre, que dieron origen, a los diferentes dialectos y lenguas actuales.
 
-
-
-_______________  `¿De dónde surge tal diversidad?,¿Cuál es el origen de las lenguas?`_______________
+-------------------------------------------------------------------------------------------------
+|||  `¿De dónde surge tal diversidad?,¿Cuál es el origen de las lenguas?` |||
 
 
 
@@ -108,6 +107,13 @@ Puedes curiosear en
  
 
 
+***
+
+***
+
+***
+
 '_Sea como fuere,el lenguaje será tu acompañante de viaje desde la cuna hasta la sepultura y la herencia de tus descendientes._'
+
 
 ***
