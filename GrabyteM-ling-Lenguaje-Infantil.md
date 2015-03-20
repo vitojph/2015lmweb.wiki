@@ -49,8 +49,13 @@ Hay que señalar, además, que las niñas son las que empiezan a hablar un poco 
 ##3. Los Requisitos del Lenguaje
 
 Como podemos ver, los siguientes componentes son imprescindibles para que los actos de habla se consideren lenguaje oral:
+
 -Voluntariedad de emisión
+
 -Articulación fonética
+
 -Articulación combinatoria (no onomatopéyica)
+
 -Fin comunicativo
+
 -Contenido comunicativo
