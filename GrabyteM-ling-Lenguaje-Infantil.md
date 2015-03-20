@@ -15,5 +15,4 @@ Desde su nacimiento, los niños van desarrollando esta capacidad _gradualmente_ 
 | 0-3 meses | Gritos no articulados | - | - |      
 | 1-5 meses | Gorgoritos | Sonidos velares combinados con vocales | _[ku] [gi]_ |     
 | 5-10 meses | Balbuceo | Secuencias silábicas del tipo _C-V_ o _V-C_ |[![Babbling](http://www.aireon.com/images/youtube-icon.png)](https://youtu.be/IyV2j4BsEM8) | 
-| 10-12 meses | Secuencias polisilábicas y palabras imitadas (_"prelenguaje"_)| < 10 palabras | _ga-gui-to_ (gatito) 
-_ga-gui-to_ (cachorro)| 
+| 10-12 meses | Secuencias polisilábicas y palabras imitadas (_"prelenguaje"_)| < 10 palabras | _ga-gui-to_ (gatito)_ga-gui-to_ (cachorro)| 
