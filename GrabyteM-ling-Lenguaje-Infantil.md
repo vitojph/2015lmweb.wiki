@@ -14,5 +14,5 @@ Desde su nacimiento, los niños van desarrollando esta capacidad _gradualmente_ 
 | :------------- | :------------- |:----------------:|:----------------:|           
 | 0-3 meses | Gritos no articulados | - | - |      
 | 1-5 meses | Gorgoritos | Sonidos velares combinados con vocales | [ku] [gi] |     
-| 5-10 meses | Balbuceo | Secuencias del tipo C-V o V-C |[![Babbling](http://img1.wikia.nocookie.net/__cb20130729002447/gtawiki/images/archive/e/ef/20130729004843!Youtube_logo.png)](https://youtu.be/IyV2j4BsEM8) | 
+| 5-10 meses | Balbuceo | Secuencias del tipo C-V o V-C |[![Babbling](http://www.aireon.com/images/youtube-icon.png)](https://youtu.be/IyV2j4BsEM8) | 
 | |       +       |        +       | - | 
