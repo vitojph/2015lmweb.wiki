@@ -108,11 +108,10 @@ Puedes curiosear en
 
 
 ***
-***
 
 ***
 
 '_Sea como fuere,el lenguaje será tu acompañante de viaje desde la cuna hasta la sepultura y la herencia de tus descendientes._'
 
 
-***
+\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
