@@ -2,7 +2,7 @@
 
 
 ####División de la Fonética
-Fonética **acústica**, **auditiva** y **articulatoria** se estudian a partir de la producción del sonido articulado.
+La fonética **acústica**, **auditiva** y **articulatoria** se estudian a partir de la producción del sonido articulado.
 
 1. La **fonética acústica** estudia la onda sonora de los sonidos del lenguaje y describe sus
 índices acústicos.
