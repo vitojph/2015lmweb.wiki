@@ -1,0 +1,234 @@
+=Clasificadores Nominales chino=
+
+[[http://image.slidesharecdn.com/random-120917035546-phpapp01/95/-3-728.jpg]]
+
+==La gramática==
+En el [http://es.wikipedia.org/wiki/Idioma_chino idioma chino] todos los sustantivos son incontables y los sustantivos no cambian morfológicamente para distinguir singular de plural, por lo que la utilización del clasificador se hace obligatoria gramaticalmente, de tal manera que el uso de este tipo de partículas está muy desarrollado y normalmente tienen una presencia señalada en gramáticas y diccionarios.
+
+==El uso==
+''En chino se suele poner un clasificador entre un número y un [http://es.wikipedia.org/wiki/Sustantivo sustantivo]. A veces se omite y se entiende sin problema, pero en la lengua formal el clasificador es necesario.''
+
+El clasificador supone una diferencia con los idiomas occidentales y un aspecto complicado del chino. Aunque los [http://es.wikipedia.org/wiki/Clasificador_(ling%C3%BC%C3%ADstica) clasificadores] no llaman tanto la atención como otros tipos de palabras su uso correcto indica el nivel de conocimiento del idioma.
+
+==Los ejemplos==
+En algunos casos no se usa el clasificador, lo que indicaremos más adelante.
+Por ejemplo:
+
+'''Una persona'''
+
+    número   +  clasificador   +   sustantivo   
+
+ 	 	 	 	 
+     yí            gè                rén
+
+
+     一           个                 人
+
+
+
+
+===Los Clasificadores===
+*'''个''' '' (gè)'' Es el clasificador de uso más frecuente. En el caso de no saber qué clasificador se deber usar, puedes usar este clasificador (5 de cada 10 veces aciertas).
+
+ 
+
+*'''支''' '' (zhī)'' Se aplica a objetos alargados y muy finos. Por ejemplo: bolígrafo, pluma, lápiz, etc.
+
+
+
+*'''张''' '' (zhāng)'' Se aplica, normalmente, a objetos planos o que poseen una superficie plana de cierta extensión. Por ejemplo: papel, periódico, etc.
+
+ 
+
+*'''把''' '' (bǎ)'' Se aplica, por lo general, a objetos que tienen mango o asa; o, por extensión, a lo que cabe en una mano. Por ejemplo: cuchillo, tijera, silla, etc.
+
+ 
+
+*'''本''' '' (běn)'' Se aplica a publicaciones: libros, revistas...
+
+ 
+
+*'''辆''' '' (liàng)'' Se aplica a vehículos con ruedas.
+
+
+
+
+
+
+*'''包''' '' (bāo)'' Paquete. Se aplica a muchas cosas empaquetadas.
+
+ 
+
+*'''双''' ''(shuāng)'' Se aplica a objetos pares (por ejemplo, zapatos, guantes, calcetines, etc. ).
+
+ 
+
+*'''件''' ''(jiàn)'' Se aplica a equipajes y a ciertas prendas de vestir (camisas, camisetas, etc.). Pero no a pantalones ni a faldas.
+
+ 
+
+*'''台''' '' (tái)'' Se aplica a aparatos. Por ejemplo: televisor, ordenador, refrigerador, etc.
+
+ 
+
+*'''块''' '' (kuài)'' Se aplica a objetos que se han dividido en porciones. Por ejemplo: carne, tela, etc.
+
+ 
+
+*'''杯''' ''(bēi)'' Vaso, taza, copa. Se aplica a bebidas.
+
+ 
+
+*'''瓶''' ''(píng)'' Botella. Se aplica a bebidas.
+
+ 
+
+*'''听''' ''(tīng)'' Lata. Se aplica a bebidas en lata.
+
+ 
+
+*'''盒''' ''(hé)'' Caja, cajetilla
+
+ 
+
+*'''条''' ''(tiáo)'' Se aplica a objetos de forma larga y estrecha. Por ejemplo: toalla, collar, pez, falda, pantalones, etc.
+
+ 
+
+*'''节''' ''(jié)'' Se aplica a cosas o artículos que pueden dividirse.
+
+ 
+
+*'''套''' ''(tào)'' Juego. Se aplica a los artículos que van en combinación. Por ejemplo: traje, etc.
+
+====por ejemplo==== 
+
+<ins>Un bolígrafo</ins>
+
+   número   +   clasificador   +   sustantivo  	
+
+ 	 	 	 
+    yì             zhī             yuán zhū bǐ
+
+
+    一              支                圆珠笔
+
+<ins>Dos periódicos</ins>
+
+  número   +   clasificador   +   sustantivo  	
+
+
+   liǎng         zhāng              bào zhǐ
+
+
+
+   两             张                   报纸
+
+<ins>Tres revistas</ins>
+
+ número   +   clasificador   +   sustantivo  	
+
+  sān             běn              zá zhì
+
+
+  三              本                杂志
+
+
+<ins>Cuatro sillas</ins>
+
+ número   +    clasificador   +    sustantivo  
+
+ sì              bǎ                yǐ zī
+
+
+ 四              把                椅子
+
+
+<ins>Cinco coches</ins>
+
+ número   +    clasificador   +    sustantivo  
+
+ wǔ              liàng             chē
+
+
+ 五               辆                车
+
+
+<ins>Seis pantalones</ins>
+
+ número   +    clasificador   +    sustantivo 
+
+ liù              tiáo             kù zi
+
+
+  六               条               裤子
+
+
+
+<ins>Siete cajetillas de cigarrillos</ins>
+
+ número   +    clasificador   +    sustantivo 
+
+ qī              hé                yān
+
+
+ 七              盒                 烟
+
+
+
+<ins>Ocho camisas</ins>
+
+
+ número   +    clasificador   +    sustantivo 
+
+ bā               tiáo            kù zi
+
+
+ 八               条               裤子
+
+
+
+<ins>Nueve baterías</ins>
+
+
+ número   +    clasificador   +   sustantivo
+
+ jiǔ            jié               diàn chí
+
+
+ 九              节                 电池
+
+
+
+<ins>Diez pares de zapatos</ins>
+
+
+ número   +    clasificador   +    sustantivo
+
+ shí             shuāng              xié
+
+
+
+ 十                双                鞋
+
+
+
+<ins>Once ordenadores</ins>
+
+
+ número   +    clasificador   +    sustantivo
+
+
+ shí yī           tái            diàn nǎo
+
+
+
+ 十一             台                电脑
+
+===Una canción de los clasificadores.===
+
+[[http://sites.saschina.org/sshen/files/2010/10/2010-10-30_2301.png]]
+
+==Véase también==
+*[http://es.wikipedia.org/wiki/Gram%C3%A1tica_del_chino_mandar%C3%ADn Gramática china]
+*[http://es.wikipedia.org/wiki/Clasificador Clasificadores]
