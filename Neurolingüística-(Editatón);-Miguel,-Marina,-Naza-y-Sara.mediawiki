@@ -7,3 +7,8 @@ La '''neurolingüística''' estudia los mecanismos del [[cerebro]] humano que fa
 La neurolingüística estudia los mecanismos fisiológicos por los que el cerebro procesa la información relacionada con el lenguaje y evalúa teorías lingüísticas y psicolingüísticas, usando la ''afasiología'', la ''imagen cerebral'', la ''electrofisiología'' y los ''modelos computacionales''.
 
 ==Historia==
+
+[[File:http://www.med.ufro.cl/Recursos/neuroanatomia/archivos/fono_centros_archivos/image5201.jpg|Área de Broca y área de Wernicke]]
+
+Las raíces de la neurolingÜística se encuentra en el desarrollo de la afasiología en el siglo XIX, el estudio de los déficits lingÜísticos ([[afasias]]) que ocurren como resultado de un daño cerebral. <ref name="phillipssakai"/>  La afasiología intenta relacionar la estructura a la función mediante el análisis del efecto de las heridas cerebrales en el procesamiento del lenguaje.<ref name="kamil">{{cite web | url=http://www.tlumaczenia-angielski.info/linguistics/neurolinguistics.htm | title=Neurolinguistics | accessdate=31 January 2009 | date=12 August 2007 | first=Kamil | last=Wiśniewski | work=Język angielski online}}</ref>  Uno de los primeros en descubrir la conexión entre un área particular del cerebro y el procesamiento del lenguaje fue [[Paul Broca]],<ref name="phillipssakai">{{cite encyclopedia | last1=Phillips | first1=Colin |author2=Kuniyoshi L. Sakai | year=2005 | url=http://mind.c.u-tokyo.ac.jp/Sakai_Lab_files/Staff/KLS_Paper/KLS2005.pdf | title=Language and the brain | encyclopedia=Yearbook of Science and Technology | publisher=McGraw-Hill Publishers | pages=166&ndash;169}}</ref>
+
