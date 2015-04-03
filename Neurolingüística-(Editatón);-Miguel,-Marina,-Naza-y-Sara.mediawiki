@@ -1,0 +1,9 @@
+[[File:Gray726-Brodman.png|right|thumb|Superficie del cerebro con las áreas de Brodmann numeradas numbered]]
+
+[[File:DTI-sagittal-fibers.jpg|right|thumb|Imagen de una secuencia neuronal en el cerebro]]
+
+La '''neurolingüística''' estudia los mecanismos del [[cerebro]] humano que facilitan el conocimiento, la comprensión y la adquisición del lenguaje, ya sea hablado, escrito o con signos establecidos a partir de su experiencia o de su propia programación. Debido a su naturaleza interdisciplinar, la neurolingüística estblece su metodología y su teoría a partir de campos como la [[neurociencia]], la [[lingüística]], las [[ciencias cognitivas]], la [[neurobiología]], la [[neuropsicología]] y la [[ciencia computacional]]. Mucho trabajo en neurolongüística se se basa en modelos psicolingüísticos y lingüística teórica y se centra en investigar cómo el cerebro puede implementar los procesos que la lingüística y la psicolingüística propone como necesarios a la hora de producir y comprender el lenguaje. 
+
+La neurolingüística estudia los mecanismos fisiológicos por los que el cerebro procesa la información relacionada con el lenguaje y evalúa teorías lingüísticas y psicolingüísticas, usando la ''afasiología'', la ''imagen cerebral'', la ''electrofisiología'' y los ''modelos computacionales''.
+
+==Historia==
