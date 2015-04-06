@@ -6,14 +6,14 @@ El grado de generalidad de un corpus depende de la medida en que sus textos han 
 Corpora monolinguales permiten investigaciones sobre una lengua, mientras corpora bi- o multilinguales recogen ejemplos de más de una lengua.
 De los copora multilinguales se diferencian tres diferentes tipos:
 
-==Corpora comparativos==
+====Corpora comparativos====
 Son corporas en los cuales los textos de las diferentes lenguas son comparables en tamaño y contento, pero donde no todas las lenguas son apuntadas necesariamente con la misma precisión.
 
-==Corpora paralelos==
+====Corpora paralelos====
 Son corporas con los mismos textos en todas las lenguas anotadas.
 Un corpus paralelo famoso es la Biblia en todos los idiomas en los que está traducida.
 
-==Corpora alineados==
+====Corpora alineados====
 Son corpora paralelos en los que no todas las lenguas tienen los mismos textos, pero donde está annotado que trozo de texto corresponde a que trozo de texto en el otro idioma. Estas annotaciones se encuentran o a nivel de párrafo o bien a nivel de frases.
 
 ===Diacrónico y sincrónico===
