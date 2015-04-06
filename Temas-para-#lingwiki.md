@@ -13,4 +13,4 @@ En la medida de lo posible, tratad de organizarlo por temas.
 
 ### Lingüística de corpus 
 
-### Coherencia textual
+### Coherencia textual ([boceto](https://github.com/vitojph/2015lmweb/wiki/Coherencia-textual))
