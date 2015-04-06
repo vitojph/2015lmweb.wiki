@@ -10,3 +10,5 @@ En la medida de lo posible, tratad de organizarlo por temas.
 
 ### Morfo-sintaxis
 - Marcardores en chino ([boceto](https://github.com/vitojph/2015lmweb/wiki/Haiyan-Fu,-Weirui-Zhang,-Lin-Ma-%28trabajo-del-grupo%29))
+
+### Lingüística de corpus 
