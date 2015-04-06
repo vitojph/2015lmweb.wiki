@@ -7,7 +7,10 @@ Un corpus diacrónico recoge textos de diferentes epocas, como lo son por ejempl
 Un corpus sincrónico es una recopilación de textos del mismo periodo. Se comparen textos de diferentes estilos, diferentes niveles para entender que patrones son típicos para que grupos sociales.
 
 ===Corpus hablado===
-Al lado del corpus escrito, existen también los corpora hablados que recogen diálogos, entrevistas, conferencias etc. En la mayoría de los casos, los fragmentos hablados van acompañados de transcripciones ortográficas o fonéticas. La transcripción ortográfica más conocida es la subtitulación de peliculas, mientras la transcripción fonética usa el alfabéto fonético.
+Al lado del corpus escrito, existen también los corpora hablados que recogen diálogos, entrevistas, conferencias etc. En la mayoría de los casos, los fragmentos hablados van acompañados de transcripciones ortográficas o fonéticas.
+
+La transcripción ortográfica más conocida es la subtitulación de peliculas, mientras la transcripción fonética usa el alfabéto fonético.
+
 Los corpora hablados dependen de la situación en la que se habla: ruidos de fondo, equivocarse, vacilaciones et otros fenómenos hablados juegan un papel en el transcripto.
 
 ===Treebanks===
