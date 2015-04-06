@@ -1,5 +1,3 @@
-##Criterios de clasificación 
-
-
-###Grado de generalidad 
+==Criterios de clasificación==
+===Grado de generalidad===
 El grado de generalidad de un corpus depende de la medida en que sus textos han sido seleccionados con respecto a las diversas variedades de una lengua. Los corpora especializos se orientan a una variedad lingüística particular (sublanguage) o a un dominio restringido (lenguaje periodístico, jurídico, médico, etc). Por este motivo tienen el grado mínimo de generalidad. Por otro lado, los textos de los corpora generales pertenecen a diferentes variedades lingüísticas y son seleccionados porque componen el cuadro descriptivo de la lengua en su totalidad. Se trata, por lo tanto, de corpora plurfuncionales que son a menudo usados como recursos de referencia a la hora de estudiar una lengua, por ejemplo como fuente de datos para la elaboración de un diccionario. Frecuentemente los corpora generales se componen o se pueden dividir en varios subcorpora, es decir subconjuntos de textos que pertenecen a una variedad particular. 
