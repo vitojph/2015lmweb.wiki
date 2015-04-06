@@ -34,7 +34,7 @@ Imagen del cerebro con fMRI. Las áreas de color amarillo muestran la diferencia
 
 Además de PET y fMRI, que muestran qué áreas del cerebro se activan con determinadas tareas, los investigadores también utilizan '''imágenes de tensor de difusión''' (DTI), que muestra las vías nerviosas que conectan diferentes áreas del cerebro, proporcionando así,  una idea de lo diferente áreas interactúan. La '''espectroscopia de infrarrojo cercano''' (fNIRS) es otro método hemodinámico utilizado en tareas de lenguaje.
 
-=Métodos electrofisiológicos= 
+===Métodos electrofisiológicos===
 
 [[https://upload.wikimedia.org/wikipedia/commons/2/26/Spike-waves.png|alt=Prueba EEG]]
 Ondas cerebrales recogidas con EEG (Electroencefalografía).
