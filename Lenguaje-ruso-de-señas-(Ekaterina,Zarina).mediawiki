@@ -23,6 +23,7 @@ Hay datos que el ruso es muy diferente de las lenguas de signos que existen en K
 
 En un estudio realizado en 2012, llevado a cabo con hablantes de Moscú y Novosibirsk, reveló que la mayoría de ellos utilizan los gestos estudiados de diferentes maneras, aunque la diferencia no es por lo general en la selección de un gesto completamente diferente, y en su carácter, ubicación o configuración.Las diferencias (fuertes o débiles) se encontraron en mitad de los gestos estudiados por los hablantes de Moscú y San Petersburgo.
 
+[[http://proigrushku.ru/wp-content/uploads/2010/09/sign-langugage-rus.jpg]]
 
 == Características linguisticas. ==
 
@@ -33,21 +34,21 @@ En un estudio realizado en 2012, llevado a cabo con hablantes de Moscú y Novosi
 Los valores morfológicos se pasan en la lengua de signos rusa de diferentes maneras: como un medio de dáctilo y pronunciación de palabras con sus labios. Al igual que en otras lenguas de signos, en la lengua de signos rusa se utiliza ampliamente el cambio de paradigma educativo en la posición de los gestos. 
 Al hacer un gesto de "enseñar", dirigido a él, la dirección prevista de medidas al respecto ("Te voy a enseñar" y otras variantes), y en el desempeño de sus dedos a su supone que el objeto de estudio("enséñame"). El gesto se suele convertir en el lado donde el entrevistado (en frente del hablante, a la derecha o a la izquierda del mismo). Si no hay el interlocutor, el gesto se realiza al espacio generalmente neutro a la derecha, pasando así a "terceros".
 
-Otra característica de la morfología es que las formas verbales en el lenguaje de signos de Rusia a menudo se sustituye por un nombre (por ejemplo, "debería» → «deuda", "esquí" y "esquiador» → «esquiar»).
+Otra característica de la morfología es que las formas verbales en el lenguaje de signos de Rusia a menudo se sustituye por un nombre (''por ejemplo, "debería" → ''"deuda", "esquí" y " esquiador" → "esquiar"'').
 
 
 * ''Formas de cambios morfológicos de las palabras.''
-Plural
-Los valores de tiempo
-Los valores del tipo
-Modalidad
-Grados de comparación
-Numerales
+**Plural
+**Los valores de tiempo
+**Los valores del tipo
+**Modalidad
+**Grados de comparación
+**Numerales
 
 * ''Sintaxis.''
 
 En ruso el orden de las palabras en una oración es libre. En las características del lenguaje de signos rusos de sujeto y objeto (la posición de agente y paciente) definido por unas reglas acerca de los gestos. El orden habitual de la palabra es SVO, en los predicados con clasificadores - SOV; orden de las palabras puede variar. Si cambia el tipo para el Verbo objetivo, con la manipulación semántica de la situación - en SVO, y en presencia de modificadores - a VO.
-Hay una amplia capa de clasificadores - gestos,que transmiten los propiedades de los objetos;clasificadores del tamaño y forma; clasificadores semánticos ("hombre", "vehículo"), instrumental.Genero no es marcado gramaticalmente, excepto para la muestra, en la que se incluyó inicialmente («papá" , «mamá» ).
+Hay una amplia capa de clasificadores - gestos,que transmiten los propiedades de los objetos;clasificadores del tamaño y forma; clasificadores semánticos (''"hombre", "vehículo"''), instrumental.Genero no es marcado gramaticalmente, excepto para la muestra, en la que se incluyó inicialmente (''"papá" , "mamá"'' ).
 
 == Etimologia de los gestos. ==
 
@@ -55,9 +56,9 @@ Muchos gestos utilizados en ruso fueron tomados del lenguaje de signos francés,
 
 == Poesía. ==
 
-En el lenguaje ruso de los signos, como en muchos otros, hay una tradición poética desarrollada. El papel de la rima en las lenguas de signos es reemplazado por una configuración repetitiva y rítmica - unos movimientos suaves. Además, hay un género de canciones gestual - las palabras de canciones se traducen en lengua de signos. El teatro «Sinematograf." es responsable por traducción de las canciones.Además, En Rusia hay una compañía de la película [http://www.ark-cinema.ru Kovcheg], que alivia y distribuye películas, videos musicales y otros vídeos en el lenguaje de signos.
+En el lenguaje ruso de los signos, como en muchos otros, hay una tradición poética desarrollada. El papel de la rima en las lenguas de signos es reemplazado por una configuración repetitiva y rítmica - unos movimientos suaves. Además, hay un género de canciones gestual - las palabras de canciones se traducen en lengua de signos. El teatro [https://ru.wikipedia.org/wiki/Синематографъ Sinematograf] es responsable por traducción de las canciones.Además, En Rusia hay una compañía de la película [http://www.ark-cinema.ru Kovcheg], que alivia y distribuye películas, videos musicales y otros vídeos en el lenguaje de signos.
 
 == Historía del desarrollo del lenguaje de signos en Rusia en el siglo XIX. ==
 
 Los primeros estudios de la lengua de signos para los sordos en Rusia fueron  hechas por profesor Viktor Ivanovich Fleury. Su obra tuvo una profunda influencia sobre los investigadores posteriores. El trabajo principal de Fleury que fue publicado en 1835 analiza en primer lugar la comunicación gestual de los sordos. Gran parte del libro se le da el papel de la lengua de signos en la educación del niño sordo.El autor crea la primera descripción léxico y lexicográfico del ruso el lenguaje de señas, el libro pone el primer diccionario de Rusia Lengua de Signos.Fleury compara los gestos rusos y los gestos utilizados en el Instituto de París de Sordos, revelando sus similitudes y diferencias, tratando de describir las características de la sintaxis de la lengua de signos de Rusia y presenta muchas descripciones lingüísticas precisas.
-A finales del siglo XIX en Europa y Rusia comenzó a dominar el método oral de la enseñanza de sordos, provocando el desplazamiento de la resonancia lenguaje de señas.
+''A finales del siglo XIX en Europa y Rusia comenzó a dominar el método oral de la enseñanza de sordos, provocando el desplazamiento de la resonancia lenguaje de señas.''
