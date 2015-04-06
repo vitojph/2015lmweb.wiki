@@ -2,6 +2,20 @@
 ===Grado de generalidad===
 El grado de generalidad de un corpus depende de la medida en que sus textos han sido seleccionados con respecto a las diversas variedades de una lengua. Los corpora especializos se orientan a una variedad lingüística particular (sublanguage) o a un dominio restringido (lenguaje periodístico, jurídico, médico, etc). Por este motivo tienen el grado mínimo de generalidad. Por otro lado, los textos de los corpora generales pertenecen a diferentes variedades lingüísticas y son seleccionados porque componen el cuadro descriptivo de la lengua en su totalidad. Se trata, por lo tanto, de corpora plurfuncionales que son a menudo usados como recursos de referencia a la hora de estudiar una lengua, por ejemplo como fuente de datos para la elaboración de un diccionario. Frecuentemente los corpora generales se componen o se pueden dividir en varios subcorpora, es decir subconjuntos de textos que pertenecen a una variedad particular. 
 
+===Mono-/ Bi- y multilinguales===
+Corpora monolinguales permiten investigaciones sobre una lengua, mientras corpora bi- o multilinguales recogen ejemplos de más de una lengua.
+De los copora multilinguales se diferencian tres diferentes tipos:
+
+==Corpora comparativos==
+Son corporas en los cuales los textos de las diferentes lenguas son comparables en tamaño y contento, pero donde no todas las lenguas son apuntadas necesariamente con la misma precisión.
+
+==Corpora paralelos==
+Son corporas con los mismos textos en todas las lenguas anotadas.
+Un corpus paralelo famoso es la Biblia en todos los idiomas en los que está traducida.
+
+==Corpora alineados==
+Son corpora paralelos en los que no todas las lenguas tienen los mismos textos, pero donde está annotado que trozo de texto corresponde a que trozo de texto en el otro idioma. Estas annotaciones se encuentran o a nivel de párrafo o bien a nivel de frases.
+
 ===Diacrónico y sincrónico===
 Un corpus diacrónico recoge textos de diferentes epocas, como lo son por ejemplo los diferentes siglos. Se usa para ver como palabras desaparecen, están introducidas o cambian de significado.
 Un corpus sincrónico es una recopilación de textos del mismo periodo. Se comparen textos de diferentes estilos, diferentes niveles para entender que patrones son típicos para que grupos sociales.
