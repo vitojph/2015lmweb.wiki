@@ -24,3 +24,8 @@ Aunque la afasiología es el corazón histórico de la neurolingüística, en es
 ==Tecnología usada==
 
 La tecnología utilizada para los experimentos en neurolingüística es muy importante. Las técnicas de visualización cerebral han contribuido a la comprensión de la anatomía del cerebro y de sus funciones lingüísticas. Los métodos de visualización de imágenes cerebrales utilizados en neurolingüística se pueden clasificar en métodos '''hemodinámicos''', métodos '''electrofisiológicos''', y los métodos que estimulan la corteza directamente.
+
+=Métodos hemodinámicos=
+Las técnicas hemodinámicas tienen la ventaja de centrarse en un área del cerebro determinada, la sangre se encarga de suministrar oxígeno a la esa zona determinada (lo que se conoce como nivel de oxígeno en sangre). Estas técnicas son PET y fMRI y proporcionan una alta resolución espacial que permite al investigador determinar la ubicación de la actividad cerebral; la resolución temporal (o información sobre la sincronización de la actividad cerebral) pero, por otra parte, son escasas en la respuesta BOLD ya que ocurre mucho más lento el procesamiento del lenguaje. Además de mostrar qué partes del cerebro realizan qué tareas o cálculos específicos del lenguaje, los métodos hemodinámicos se han utilizado también para demostrar cómo se estructura la arquitectura del lenguaje en el cerebro y el cambio de distribución de la activación relacionada con el lenguaje con el paso del tiempo en función de la exposición lingüística. 
+[[https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/PET-image.jpg/531px-PET-image.jpg]]
+[[https://upload.wikimedia.org/wikipedia/commons/1/15/FMRI.jpg]]
