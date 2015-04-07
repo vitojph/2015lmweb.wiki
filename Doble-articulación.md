@@ -1,0 +1,1 @@
+[Artículo doble articulación (Boceto)](https://es.wikipedia.org/wiki/Doble_articulaci%C3%B3n)
