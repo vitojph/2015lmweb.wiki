@@ -12,7 +12,7 @@ En la medida de lo posible, tratad de organizarlo por temas.
 
 
 ### Morfo-sintaxis
-- El concepto de [palabra]() y sus problemas de delimitación. 
+- El concepto de [palabra](https://es.wikipedia.org/wiki/Palabra) y sus problemas de delimitación. 
 - Clasificadores del chino mandarín, a partir del ([boceto](https://github.com/vitojph/2015lmweb/wiki/Haiyan-Fu,-Weirui-Zhang,-Lin-Ma-%28trabajo-del-grupo%29)).
 
 ### Lingüística del Corpus 
