@@ -5,7 +5,7 @@ En esta página vamos a hacer un pequeño listado/índice con las contribuciones
 En la medida de lo posible, tratad de organizarlo por temas.
 
 ### Filología
-- [Eslavística]() 
+- [Eslavística](https://es.wikipedia.org/wiki/Filolog%C3%ADa_Eslava), a partir del [boceto](https://github.com/vitojph/2015lmweb/wiki/Eslav%C3%ADstica-(editat%C3%B3n)Aleksandra-Frolova,Carlos-Merch%C3%A1n-y-Carolina-Fern%C3%A1ndez.)
 
 ### Lenguaje y cerebro
 - [Neurolingüística](https://es.wikipedia.org/wiki/Neuroling%C3%BC%C3%ADstica), a partir del [borrador](https://github.com/vitojph/2015lmweb/wiki/Neuroling%C3%BC%C3%ADstica-(Editat%C3%B3n);-Miguel,-Marina,-Naza-y-Sara). 
@@ -15,7 +15,8 @@ En la medida de lo posible, tratad de organizarlo por temas.
 - El concepto de [palabra]() y sus problemas de delimitación. 
 - Clasificadores del chino mandarín, a partir del ([boceto](https://github.com/vitojph/2015lmweb/wiki/Haiyan-Fu,-Weirui-Zhang,-Lin-Ma-%28trabajo-del-grupo%29)).
 
-### [Corpus lingüístico](https://es.wikipedia.org/wiki/Corpus_ling%C3%BC%C3%ADstico), a partir del ([boceto](https://github.com/vitojph/2015lmweb/wiki/Ling%C3%BC%C3%ADstica-de-corpus-(Lisa,-Mario,-Milda)))
+### Lingüística del Corpus 
+- [Corpus lingüístico](https://es.wikipedia.org/wiki/Corpus_ling%C3%BC%C3%ADstico), a partir del ([boceto](https://github.com/vitojph/2015lmweb/wiki/Ling%C3%BC%C3%ADstica-de-corpus-(Lisa,-Mario,-Milda)))
 
 ### Lingüística Textual
 - [Coherencia textual](https://es.wikipedia.org/wiki/Coherencia_textual) a partir del ([boceto](https://github.com/vitojph/2015lmweb/wiki/Coherencia-textual)).
