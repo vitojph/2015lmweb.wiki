@@ -1,6 +1,6 @@
 =El concepto palabra y sus problemas de delimitación=
 
-·´´´Problemas del uso de la palabra palabra:´´´
+·´´´ Problemas del uso de la palabra palabra: ´´´
 
   -	´´´Ambigüedad´´´ de término por su uso polivalente y no siempre especializado .
   -	**Distintas aproximaciones** al problema:
