@@ -14,7 +14,7 @@ Las relaciones son los elementos que relacionan unos conceptos con otros haciend
 La coherencia se diferencia de la cohesión en el campo de aplicación. De este modo la coherencia hace referencia a la semántica del texto, mientras que la cohesión hace referencia a la parte sintáctica.
 
 == Significado de los términos ==
-La misma palabra o frase puede tener más de un significado dependiendo del contexto. Normalmente el significado que se intenta transmitir es claro, aunque a menudo se dan casos de [[ambigüedad (lngüística)|ambigüedad]]. En otros casos se produce la '''versatilidad''' del término, que es aquella que se da cuando se utilizan varios significados posibles en el contexto en que se está de forma intencionada, como es el caso de la poesía o los chistes.
+La misma palabra o frase puede tener más de un significado dependiendo del contexto. Normalmente el significado que se intenta transmitir es claro, aunque a menudo se dan casos de ambigüedad. En otros casos se produce la versatilidad del término, que es aquella que se da cuando se utilizan varios significados posibles en el contexto en que se está de forma intencionada, como es el caso de la poesía o los chistes.
 
 == Bibliografía ==
 https://it.wikipedia.org/wiki/Coerenza_%28linguistica%29
