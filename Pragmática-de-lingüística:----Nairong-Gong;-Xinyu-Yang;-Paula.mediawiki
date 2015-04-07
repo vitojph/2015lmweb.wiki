@@ -6,7 +6,15 @@ __TOC__
 ==Introducción==
 
 ===Referencia e inferencia===
+La referencia es un acto realizado por un comunicante que envía un mensaje (ya sea hablado, escrito o mediante otros códigos lingüísticos) para identificar algo. Para este fin utiliza determinadas expresiones. Para cada palabra o para cada sintagma existe un "rango de referencia"; una misma palabra puede referirse a numerosas entidades reales. Incluso podemos referirnos a cosas que no sabemos cómo denominar e inventar un nombre o expresión para ellas.
+
+Sin embargo, la inferencia es un acto que realiza el receptor del mensaje (oyente o lector) para interpretar correctamente la referencia. Las palabras en sí no refieren, sino que el que refiere es quien las emplea si las conoce o aprende. El éxito de cualquier acto de comunicación depende en gran medida de la habilidad del oyente/lector de inferir lo que el hablante quiere decir.
 
 ===Teorías pragmáticas===
+El desarrollo histórico de la pragmática ha dado lugar a diversas explicaciones de aspectos parciales del uso del lenguaje complementarias entre sí. Las diversas teorías resultantes se refieren sólo a aspectos parciales, por lo que un estudio completo de todos ellos puede requerir el análisis de varios de esos enfoques. Las teorías sobre la comunicación humana más frecuentemente citadas en los manuales de gramática son:
+*La teoría de los actos de habla de Searle, basada en el enfoque anterior de Austin, que explica cómo se producen ciertos malentendidos e identifica algunos supuestos que permiten explicar por qué oraciones con formas gramaticales diferentes tienen aproximadamente el mismo sentido pragmático.
+*La teoría de la relevancia de Sperber y Wilson, que a través de un esquema semiformal explica cómo los hablantes hacen deducciones e inferencias a partir de lo que se va diciendo en una conversación o interacción lingüística para ir creando un contexto lingüístico en el que interpretar debidamente los siguientes enunciados.
+*El principio de cooperación de Grice, que, al estilo de la teoría de juegos, estudia cómo los participantes en una interacción usan ciertos principios tácitos que facilitan la inferencia e interpretación de lo que se dice.
+*La teoría de la argumentación de Anscombre y Ducrot, que analiza los elementos lingüísticos asociados al razonamiento informal, observa cómo los argumentos y las conclusiones son introducidos en una discusión y establece lo que es un argumento típico pragmáticamente pertinente, aunque no estrictamente lógico.
 
 ==Principio cooperativo de Grice==
