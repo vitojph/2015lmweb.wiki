@@ -4,6 +4,7 @@ La '''pragmática''' o '''pragmalingüística''' es un subcampo de la [[lingüí
 __TOC__
 
 ==Introducción==
+Las oraciones en sí mismas comportan un contenido semántico, pero su significado e interpretación adecuados no dependen sólo de ese contenido sino que requieren un contexto lingüístico definido para ser interpretadas. Es un hecho elemental bien conocido que una misma oración puede tener intenciones o interpretaciones diferentes en diferentes contextos (puede ser literal, irónica o metafórica). De hecho, en pragmática se distingue entre enunciado (acto locutivo) y oración (forma gramatical que toma el acto locutivo). Diversos autores han tratado de caracterizar diversos aspectos del conocimiento pragmático del hablante para explicar cómo este hace deducciones e inferencias sobre la intencionalidad de las frases y, junto con la decodificación gramatical que da el contenido semántico literal, interpreta adecuadamente los enunciados.
 
 ===Referencia e inferencia===
 La referencia es un acto realizado por un comunicante que envía un mensaje (ya sea hablado, escrito o mediante otros códigos lingüísticos) para identificar algo. Para este fin utiliza determinadas expresiones. Para cada palabra o para cada sintagma existe un "rango de referencia"; una misma palabra puede referirse a numerosas entidades reales. Incluso podemos referirnos a cosas que no sabemos cómo denominar e inventar un nombre o expresión para ellas.
