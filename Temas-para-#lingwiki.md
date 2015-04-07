@@ -26,5 +26,5 @@ En la medida de lo posible, tratad de organizarlo por temas.
 - [Glotofagia](https://es.wikipedia.org/wiki/Glotofagia) o muerte de lenguas, a partir del [boceto](https://github.com/encinasm/Wiki/wiki).
 
 ### Pragmática
-- [Pragmática de lingüística](http://es.wikipedia.org/wiki/Pragm%C3%A1tica) ([boceto](https://github.com/vitojph/2015lmweb/wiki/PRAGM%C3%81TICA:-NAIRONG-GONG;-XINYU-YANG;-PAULA-DE-LAS-MUELAS-RUIZ))
-- [Lingüística general](http://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica) ([boceto] (https://github.com/vitojph/2015lmweb/wiki/LING%C3%9C%C3%8DSTICA-GENERAL))
+- [Pragmática de lingüística](http://es.wikipedia.org/wiki/Pragm%C3%A1tica) a partir del [boceto](https://github.com/vitojph/2015lmweb/wiki/PRAGM%C3%81TICA:-NAIRONG-GONG;-XINYU-YANG;-PAULA-DE-LAS-MUELAS-RUIZ)
+- [Lingüística general](http://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica) a partir del [boceto] (https://github.com/vitojph/2015lmweb/wiki/LING%C3%9C%C3%8DSTICA-GENERAL)
