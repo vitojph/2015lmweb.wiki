@@ -1,4 +1,4 @@
-#El concepto palabra y sus problemas de delimitación
+=El concepto palabra y sus problemas de delimitación=
 
 ·**Problemas del uso de la palabra palabra:**
 
