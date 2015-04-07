@@ -13,6 +13,6 @@ Las relaciones son los elementos que relacionan unos conceptos con otros haciend
 == Diferencias de aplicación entre coherencia y cohesión ==
 La coherencia se diferencia de la cohesión en el campo de aplicación. De este modo la coherencia hace referencia a la semántica del texto, mientras que la cohesión hace referencia a la parte sintáctica.
 
-Bibliografía
+== Bibliografía ==
 https://it.wikipedia.org/wiki/Coerenza_%28linguistica%29
 https://en.wikipedia.org/wiki/Coherence_%28linguistics%29
