@@ -14,7 +14,7 @@ En la medida de lo posible, tratad de organizarlo por temas.
 ### Morfo-sintaxis
 - El concepto de [palabra](https://es.wikipedia.org/wiki/Palabra) y sus problemas de delimitación. 
 - Clasificadores del chino mandarín, a partir del ([boceto](https://github.com/vitojph/2015lmweb/wiki/Haiyan-Fu,-Weirui-Zhang,-Lin-Ma-%28trabajo-del-grupo%29)).
-- [Radicales](https://es.wikipedia.org/wiki/Radical_(sinograma)
+- [Radicales](https://es.wikipedia.org/wiki/Radical_(sinograma))
 
 ### Lingüística del Corpus 
 - [Corpus lingüístico](https://es.wikipedia.org/wiki/Corpus_ling%C3%BC%C3%ADstico), a partir del ([boceto](https://github.com/vitojph/2015lmweb/wiki/Ling%C3%BC%C3%ADstica-de-corpus-(Lisa,-Mario,-Milda)))
