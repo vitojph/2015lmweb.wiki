@@ -1,4 +1,4 @@
-=Componentes semánticos=
+==Componentes semánticos==
 
 Ver también: determinativo
 Más del 80% de los caracteres chinos son compuestos fono-semántico, con un componente semántico dando una amplia categoría de significado y un componente fonético que sugiere el sonido. Por lo general, el radical es también el componente semántico, pero esto no es siempre el caso. Así, aunque algunos autores utilizan el término "radical" para los componentes semánticos (義 符 Yifu), otros distinguen a este último como "determinativos" o "significs" o algún otro término.
