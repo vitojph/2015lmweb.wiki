@@ -11,6 +11,6 @@ En la medida de lo posible, tratad de organizarlo por temas.
 ### Morfo-sintaxis
 - Marcardores en chino ([boceto](https://github.com/vitojph/2015lmweb/wiki/Haiyan-Fu,-Weirui-Zhang,-Lin-Ma-%28trabajo-del-grupo%29))
 
-### Lingüística de corpus 
+### Lingüística de corpus ([boceto](https://github.com/vitojph/2015lmweb/wiki/Ling%C3%BC%C3%ADstica-de-corpus-(Lisa,-Mario,-Milda)))
 
 ### Coherencia textual ([boceto](https://github.com/vitojph/2015lmweb/wiki/Coherencia-textual))
