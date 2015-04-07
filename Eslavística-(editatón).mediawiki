@@ -9,21 +9,21 @@ __TOC__
 
 El origen de los estudios eslavos comenzó en los siglos XVI-XVII, cuando aparecieron gramáticas [http://es.wikipedia.org/wiki/Idioma_checo checas], [http://es.wikipedia.org/wiki/Idioma_polaco polacas], [http://es.wikipedia.org/wiki/Idioma_esloveno eslovenas], [http://es.wikipedia.org/wiki/Idioma_croata croatas], de [http://es.wikipedia.org/wiki/Eslavo_eclesi%C3%A1stico eslavo eclesiástico] y  otras obras gramaticales y asimismo cuando fue escrito, "Gramatichno izkazane" de Krizhanich (1666). Los precursores de eslavística científica en el siglo XVIII son  V. Durih que era de la República Checa, M. Lomonosov y A. Schlózer en Rusia y otros. El primer filólogo eslava importante, que sentó las bases de eslavística científica, era el checo Josef Dobrovskij, quien escribió la gramática científica del [https://es.wikipedia.org/wiki/Antiguo_eslavo_eclesi%C3%A1stico antiguo eslavo eclesiástico] (1822), Gramática Checa (1809), la historia de la lengua y literatura checas (1792), y determinar el círculo de problemas que enfrenta la eslavistica de los siglos XIX y XX y  que aún mantienen relevancia hasta nuestros días: un estudio comparativo de las lenguas eslavas, el estudio del eslavo antiguo, la estructura gramatical de las lenguas eslavas modernas, tradición de Círilo y Metodio (es decir, el problema de la aparición de la escritura eslava y su desarrollo posterior).
 
-==Círculos de Estudios Eslavos==
+===Círculos de Estudios Eslavos===
 
-===Escuela rusa===
+====Escuela rusa====
 
 Los círculos de eslavística rusos los encabezaron N. Rumyantsev y A. Shishkov, así como las actividades de K. Kalaidovich, P. Koppen, Y. Venelin y otros llevaron a la creación de departamentos eslavas (después de 1835) en las universidades rusas. Antes de tomar crear las cátedras, estos científicos, hicieron un viaje de investigación por de las tierras eslavas, lo que les permitió descubrir muchos manuscritos antiguos, para recoger material rico de dialectológica y folclore.
 
-===Escuela checa===
+====Escuela checa====
 
 En la primera mitad del siglo XIX un importante centro de eslavística fue el de Praga. De allí fue J. Jungmann, autor del diccionario checo (1835-1839), historiador P. J . Safarik, autor de "Historia de Lenguas y Literaturas eslavas" (1826), y folclorista F. Chelakovsky, que ha creado una serie de conferencias sobre la gramática comparada de Eslavo (ed. 1853). 
 
-===Escuela serbia===
+====Escuela serbia====
 
 En Viena ha vivido y trabajado serbio V. Karadzic, el autor del primer diccionario serbio, creado sobre la base de la población (1ª ed -. 1818), y una breve gramática ("Pismenitsa") de Lengua de Serbia (1814). Compartía la opinión de Kopitar de la posibilidad de crear un nuevo lenguaje literario con la base del habla popular y no en la de un libro. Su trabajo fue continuado por J. Danichich, el autor del Diccionario histórico de serbio.
 
-===Escuela polaca===
+====Escuela polaca====
 
 La lingüística polacá durante este período llevó a cabo trabajo lexicográfica de S. Linde, creador de "diccionario de la lengua polaca" (Vol 1-6, 1807-1814.), que ofrece las primeros muestras serias de lexicografía comparativa eslava; investigación gramatical fue tomada por parte de Y. Mrozinsky, quien escribió "Los primeros fundamentos básicos de la gramática de la lengua polaca" (1822). 
 
