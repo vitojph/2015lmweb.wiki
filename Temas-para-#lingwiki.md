@@ -24,3 +24,7 @@ En la medida de lo posible, tratad de organizarlo por temas.
 
 ### Sociolingüística
 - [Glotofagia](https://es.wikipedia.org/wiki/Glotofagia) o muerte de lenguas, a partir del [boceto](https://github.com/encinasm/Wiki/wiki).
+
+### Pragmática
+- Pragmática de lingüística
+- Lingüística general
