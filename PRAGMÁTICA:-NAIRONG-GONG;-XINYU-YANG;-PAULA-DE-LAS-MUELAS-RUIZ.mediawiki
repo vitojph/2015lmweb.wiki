@@ -31,18 +31,18 @@ El símbolo >> se emplea para expresar la relación de presuposición. De tal fo
 
 ===Presuposiciones existenciales===
 Se infieren de expresiones posesivas o determinativas ya que en cualquiera de ellas se asume la existencia de lo expresado por el emisor. Por ejemplo:
-1a. Nuestra bicicleta.
-1b. Nosotros tenemos una bicicleta.
-1c. a. >> b.
-2a. El niño está jugando.
+ 1a. Nuestra bicicleta.
+ 1b. Nosotros tenemos una bicicleta.
+ 1c. a. >> b.
+ 2a. El niño está jugando.
  2b. Existe un niño.
-2c. a >> b
+ 2c. a >> b
 
 ==Teoría de la argumentación de Anscombre y Ducrot==
 
 A diferencia del resto de temas estudiados por la tradición pragmática anglosajona, que se centra en la adecuación de los enunciados a la situación externa, el trabajo de Anscombre y Ducrot apunta más al [http://es.wikipedia.org/wiki/Contexto_ling%C3%BC%C3%ADstico contexto lingüístico] y a la estructura interna del [http://es.wikipedia.org/wiki/An%C3%A1lisis_del_discurso discurso]; en particular, a las relaciones implicacionales o encadenamientos de la argumentación discursiva. En concreto, estos dos autores pretenden demostrar que el encadenamiento depende más de la estructura lingüística de los enunciados y de los elementos que los introducen o marcan, que de su contenido semántico o su estructura lógica estricta. Comúnmente, se entiende por [http://es.wikipedia.org/wiki/An%C3%A1lisis_del_discurso argumentación] tanto el conjunto de estrategias dirigidas a organizar adecuadamente un discurso persuasivo, como la estructura lógica del razonamiento subyacente. Ducrot y Anscombre consideran queargumentar es, básicamente, dar razones a favor de una conclusión:
 
-''''Un emisor hace una argumentación cuando presenta un enunciado (o un conjunto de enunciados) E1 [argumentos] para hacer admitir otro enunciado (o conjunto de enunciados)E2 [conclusión][1]''''
+<code>Un emisor hace una argumentación cuando presenta un enunciado (o un conjunto de enunciados) E1 [argumentos] para hacer admitir otro enunciado (o conjunto de enunciados)E2 [conclusión][1]</code>
 
 Puede decirse, por tanto, que una argumentación es un cierto tipo de relación discursiva que enlaza uno o varios argumentos con una conclusión.
 Se tendrá en cuenta que no debe entenderse aquí argumentar como 'demostrar formalmente la validez de una conclusión, o la veracidad de una aserción', ya que la mayoría de las argumentaciones convincentes no son estrictamente lógicas y se basan en otros factores psicológicos, así como de estructura interna de los enunciados, que ejercen un efecto persuasivo sobre el oyente y no tienen que ver con la lógica. La expresión clave, opuesta a la concepción estrictamente lógica, es hacer admitir: se trata de presentar algo como si fuera una buena razón para llegar a una conclusión determinada; pero no se afirma que lo sea realmente.
