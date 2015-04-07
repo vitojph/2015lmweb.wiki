@@ -1,5 +1,7 @@
 =Pragmática=
 
+[[https://marismasdeltinto-ccl.wikispaces.com/file/view/comp.JPG/503737740/comp.JPG]]
+
 La '''pragmática''' o '''pragmalingüística''' es un subcampo de la [[lingüística]], también estudiado por ''la filosofía del lenguaje'', ''la filosofía de la [http://es.wikipedia.org/wiki/Comunicaci%C3%B3n comunicación] y la psicolingüística o psicología del lenguaje'', que se interesa por el modo en que el contexto influye en la interpretación del [http://es.wikipedia.org/wiki/Significado significado]. El contexto debe entenderse como situación, ya que puede incluir cualquier aspecto extralingüístico: situación comunicativa, conocimiento compartido por los hablantes, relaciones interpersonales, etc. La pragmática toma en consideración los factores extralingüísticos que condicionan el [http://es.wikipedia.org/wiki/Uso_del_lenguaje uso del lenguaje], esto es, todos aquellos factores a los que no se hace referencia en un estudio puramente formal.
 __TOC__
 
@@ -52,7 +54,12 @@ A diferencia del resto de temas estudiados por la tradición pragmática anglosa
 Puede decirse, por tanto, que una argumentación es un cierto tipo de relación discursiva que enlaza uno o varios argumentos con una conclusión.
 Se tendrá en cuenta que no debe entenderse aquí argumentar como 'demostrar formalmente la validez de una conclusión, o la veracidad de una aserción', ya que la mayoría de las argumentaciones convincentes no son estrictamente lógicas y se basan en otros factores psicológicos, así como de estructura interna de los enunciados, que ejercen un efecto persuasivo sobre el oyente y no tienen que ver con la lógica. La expresión clave, opuesta a la concepción estrictamente lógica, es hacer admitir: se trata de presentar algo como si fuera una buena razón para llegar a una conclusión determinada; pero no se afirma que lo sea realmente.
 
-
+[[http://2.bp.blogspot.com/-fqf9ogneRc0/Uz7zGhlC7fI/AAAAAAAAADU/OhLNI8yl14g/s1600/MAPA+DE+IDEAS+PENSAR+LA+IMAGEN.jpg]]
+[[http://3.bp.blogspot.com/-ehHjWkf0bzQ/TfduQ4ihO7I/AAAAAAAAABg/iscwUd83qE0/s400/tema+1.jpg]]
+[[http://2.bp.blogspot.com/-SSrl2GcZ4Nw/Tfd3hSqDUGI/AAAAAAAAABk/8cf8YHt6sII/s400/tema+2.jpg]]
+[[http://3.bp.blogspot.com/-zUYq-70HnbE/Tfd3pvnvvbI/AAAAAAAAABo/S0in4olniLM/s400/tema+3.jpg]]
+[[http://1.bp.blogspot.com/-k_aJKfj_61Q/Tf-qRCLwetI/AAAAAAAAABw/FVrbArL5Kbg/s400/tema+4.jpg]]
+[[http://3.bp.blogspot.com/-bK-vV8jqDy8/Tfd3vDghyYI/AAAAAAAAABs/fSnCyazwTS0/s400/tema+5.jpg]]
 
 ==Análisis pragmático==
 En el análisis pragmático se analizan diferentes variables relevantes para la comprensión de un enunciado o para explicar la elección de determinadas formas de realizar el enunciado en función de los factores contextuales. Entre las variables relevantes están:
@@ -64,7 +71,7 @@ En el análisis pragmático se analizan diferentes variables relevantes para la 
 * destinatario
 * enunciado y el tono de mensaje
 
-
+[[http://www.clubforenses.com/wp-content/uploads/Ling%C3%BCistica-forense-2.jpg]]
 
 ==Referencias==
 <code> 1.  Anscombre y Ducrot, 1983, p. 8 </code>
