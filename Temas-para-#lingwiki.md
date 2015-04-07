@@ -4,13 +4,21 @@ En esta página vamos a hacer un pequeño listado/índice con las contribuciones
 
 En la medida de lo posible, tratad de organizarlo por temas.
 
+### Filología
+- [Eslavística]() 
+
 ### Lenguaje y cerebro
-- Neurolingüística
+- [Neurolingüística](https://es.wikipedia.org/wiki/Neuroling%C3%BC%C3%ADstica), a partir del [borrador](https://github.com/vitojph/2015lmweb/wiki/Neuroling%C3%BC%C3%ADstica-(Editat%C3%B3n);-Miguel,-Marina,-Naza-y-Sara). 
 
 
 ### Morfo-sintaxis
-- Marcardores en chino ([boceto](https://github.com/vitojph/2015lmweb/wiki/Haiyan-Fu,-Weirui-Zhang,-Lin-Ma-%28trabajo-del-grupo%29))
+- El concepto de [palabra]() y sus problemas de delimitación. 
+- Clasificadores del chino mandarín, a partir del ([boceto](https://github.com/vitojph/2015lmweb/wiki/Haiyan-Fu,-Weirui-Zhang,-Lin-Ma-%28trabajo-del-grupo%29)).
 
-### Lingüística de corpus ([boceto](https://github.com/vitojph/2015lmweb/wiki/Ling%C3%BC%C3%ADstica-de-corpus-(Lisa,-Mario,-Milda)))
+### [Corpus lingüístico](https://es.wikipedia.org/wiki/Corpus_ling%C3%BC%C3%ADstico), a partir del ([boceto](https://github.com/vitojph/2015lmweb/wiki/Ling%C3%BC%C3%ADstica-de-corpus-(Lisa,-Mario,-Milda)))
 
-### Coherencia textual ([boceto](https://github.com/vitojph/2015lmweb/wiki/Coherencia-textual))
+### Lingüística Textual
+- [Coherencia textual](https://es.wikipedia.org/wiki/Coherencia_textual) a partir del ([boceto](https://github.com/vitojph/2015lmweb/wiki/Coherencia-textual)).
+
+### Sociolingüística
+- [Glotofagia](https://es.wikipedia.org/wiki/Glotofagia) o muerte de lenguas, a partir del [boceto](https://github.com/encinasm/Wiki/wiki).
