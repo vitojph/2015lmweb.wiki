@@ -5,6 +5,12 @@ El grado de generalidad de un corpus depende de la medida en que sus textos han 
 ===Tamaño===
 
 El tamaño del corpus es determinado por el número de palabras que contiene el mismo corpus en el caso de los corpora de lengua escrita. En cambio, en los corpora de lengua hablada, se tiene en cuenta las horas de grabación. Podemos distinguir corpora cerrados y abiertos. El primero es la versión del corpus estándar tradicional, en el cual la cantidad de los textos y de las palabras viene ya prefijado en la fase inicial del proyecto. Los corpora cerrados son como una especie de fotografía de una lengua a través de los textos seleccionados, pero no son adaptados a seguir los cambios y la evolución que se da en una lengua como con su naturaleza intrínsecamente dinámica. Con el fin de superar este límite, John Sinclair propuso extender la noción tradicional de corpus a instrumento de observación lingüística. Los corpus cuya función es principalmente observar la lengua (monitor corpus) es un conjunto abierto de textos que cambia en el tiempo, ya que va introduciendo textos nuevos seleccionados conforme a los mismos criterios usados para elegir textos anteriores. Este tipo de corpus permite por ejemplo observar el carácter cambiante del léxico de la lengua en cuestión y por lo tanto puede ser usado en contextos lexicográficos como fuente de datos para a los diccionarios actualizados.
+
+===Corpus representativo===
+Un corpus es representativo cuando tiene rasgos de todo el ámbito de la variabilidad y las propiedades de una lengua. Esto significa que un corpus debe proporcionar un modelo de las propiedades lingüísticas del lenguaje analizado de la manera más verosímil posible. De esta manera, debe ser posible aplicar los textos del corpus a una población entera.
+
+==Tipos de corpora==
+
 ===Mono-/ Bi- y multilinguales===
 Corpora monolinguales permiten investigaciones sobre una lengua, mientras corpora bi- o multilinguales recogen ejemplos de más de una lengua.
 De los copora multilinguales se diferencian tres diferentes tipos:
