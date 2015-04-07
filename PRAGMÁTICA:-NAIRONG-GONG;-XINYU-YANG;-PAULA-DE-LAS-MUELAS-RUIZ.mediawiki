@@ -17,8 +17,10 @@ Sin embargo, la '''inferencia''' es un acto que realiza el receptor del mensaje 
 ===Teorías pragmáticas===
 El desarrollo histórico de la pragmática ha dado lugar a diversas explicaciones de aspectos parciales del uso del lenguaje complementarias entre sí. Las diversas teorías resultantes se refieren sólo a aspectos parciales, por lo que un estudio completo de todos ellos puede requerir el análisis de varios de esos enfoques. Las teorías sobre la comunicación humana más frecuentemente citadas en los manuales de gramática son:
 *La [http://es.wikipedia.org/wiki/Teor%C3%ADa_de_los_actos_de_habla teoría de los actos de habla] de [http://es.wikipedia.org/wiki/John_Searle Searle], basada en el enfoque anterior de [http://es.wikipedia.org/wiki/John_Langshaw_Austin Austin], que explica cómo se producen ciertos malentendidos e identifica algunos supuestos que permiten explicar por qué oraciones con formas gramaticales diferentes tienen aproximadamente el mismo sentido pragmático.
+ [[http://www.cse.iitk.ac.in/users/se367/10/presentation_local/John%20R.%20Searle's%20Chinese%20room_files/John%20Searle.jpg]]
 *La teoría de la relevancia de [http://es.wikipedia.org/wiki/Dan_Sperber Sperber y Wilson], que a través de un esquema semiformal explica cómo los hablantes hacen deducciones e inferencias a partir de lo que se va diciendo en una conversación o interacción lingüística para ir creando un contexto lingüístico en el que interpretar debidamente los siguientes enunciados.
 *El principio de cooperación de [http://es.wikipedia.org/wiki/Paul_Grice Grice], que, al estilo de la [http://es.wikipedia.org/wiki/Teor%C3%ADa_de_juegos teoría de juegos], estudia cómo los participantes en una interacción usan ciertos principios tácitos que facilitan la inferencia e interpretación de lo que se dice.
+ [[https://siobhanchapman.files.wordpress.com/2013/03/paul-grice-retouched.jpg]]
 *La teoría de la argumentación de Anscombre y Ducrot, que analiza los elementos lingüísticos asociados al razonamiento informal, observa cómo los argumentos y las conclusiones son introducidos en una discusión y establece lo que es un argumento típico pragmáticamente pertinente, aunque no estrictamente lógico.
 
 
@@ -54,7 +56,6 @@ A diferencia del resto de temas estudiados por la tradición pragmática anglosa
 Puede decirse, por tanto, que una argumentación es un cierto tipo de relación discursiva que enlaza uno o varios argumentos con una conclusión.
 Se tendrá en cuenta que no debe entenderse aquí argumentar como 'demostrar formalmente la validez de una conclusión, o la veracidad de una aserción', ya que la mayoría de las argumentaciones convincentes no son estrictamente lógicas y se basan en otros factores psicológicos, así como de estructura interna de los enunciados, que ejercen un efecto persuasivo sobre el oyente y no tienen que ver con la lógica. La expresión clave, opuesta a la concepción estrictamente lógica, es hacer admitir: se trata de presentar algo como si fuera una buena razón para llegar a una conclusión determinada; pero no se afirma que lo sea realmente.
 
-[[http://2.bp.blogspot.com/-fqf9ogneRc0/Uz7zGhlC7fI/AAAAAAAAADU/OhLNI8yl14g/s1600/MAPA+DE+IDEAS+PENSAR+LA+IMAGEN.jpg]]
 [[http://3.bp.blogspot.com/-ehHjWkf0bzQ/TfduQ4ihO7I/AAAAAAAAABg/iscwUd83qE0/s400/tema+1.jpg]]
 [[http://2.bp.blogspot.com/-SSrl2GcZ4Nw/Tfd3hSqDUGI/AAAAAAAAABk/8cf8YHt6sII/s400/tema+2.jpg]]
 [[http://3.bp.blogspot.com/-zUYq-70HnbE/Tfd3pvnvvbI/AAAAAAAAABo/S0in4olniLM/s400/tema+3.jpg]]
