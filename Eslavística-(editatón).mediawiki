@@ -1,13 +1,13 @@
 =Eslavística=
 
 
-'''Eslavística, Filología Eslava o Estudios Eslavos''' es un conjunto de disciplinas científicas de la lengua, la literatura, el folklore, la historia, la cultura material y espiritual de los pueblos eslavos. Sección lingüística eslava de esos estudios explora las lenguas eslavas, su origen, la historia, el estado actual, la división dialectal, la historia y el funcionamiento de las lenguas literarias. 
+'''Eslavística, Filología Eslava''' o '''Estudios Eslavos''' es un conjunto de disciplinas científicas de la lengua, la literatura, el folklore, la historia, la cultura material y espiritual de los pueblos eslavos. Sección lingüística eslava de esos estudios explora las lenguas eslavas, su origen, la historia, el estado actual, la división dialectal, la historia y el funcionamiento de las lenguas literarias. 
 
 __TOC__
 
 ==Historia==
 
-El origen de los estudios eslavos comenzó en los siglos XVI-XVII, cuando aparecieron gramáticas [http://es.wikipedia.org/wiki/Idioma_checo checas], [http://es.wikipedia.org/wiki/Idioma_polaco polacas], [http://es.wikipedia.org/wiki/Idioma_esloveno eslovenas], [http://es.wikipedia.org/wiki/Idioma_croata croatas], de [http://es.wikipedia.org/wiki/Eslavo_eclesi%C3%A1stico eslavo eclesiástico] y  otras obras gramaticales y asimismo cuando fue escrito, "Gramatichno izkazane" de Krizhanich (1666). Los precursores de eslavística científica en el siglo XVIII son  V. Durih que era de la República Checa, M. Lomonosov y A. Schlózer en Rusia y otros. El primer filólogo eslava importante, que sentó las bases de eslavística científica, era el checo Josef Dobrovskij, quien escribió la gramática científica del [https://es.wikipedia.org/wiki/Antiguo_eslavo_eclesi%C3%A1stico antiguo eslavo eclesiástico] (1822), Gramática Checa (1809), la historia de la lengua y literatura checas (1792), y determinar el círculo de problemas que enfrenta la eslavistica de los siglos XIX y XX y  que aún mantienen relevancia hasta nuestros días: un estudio comparativo de las lenguas eslavas, el estudio del eslavo antiguo, la estructura gramatical de las lenguas eslavas modernas, tradición de Círilo y Metodio (es decir, el problema de la aparición de la escritura eslava y su desarrollo posterior). (En Rusia estos problemas se desarrollaron AH Oriente (ver Estudios de Rusia.) En Viena -. B. Kopitar, el editor de una serie de manuscritos eslavo antiguo, t H. "Klotz Compendio" (1836), y autor de un gran gramática de la lengua eslovena (1808))
+El origen de los estudios eslavos comenzó en los siglos XVI-XVII, cuando aparecieron gramáticas [http://es.wikipedia.org/wiki/Idioma_checo checas], [http://es.wikipedia.org/wiki/Idioma_polaco polacas], [http://es.wikipedia.org/wiki/Idioma_esloveno eslovenas], [http://es.wikipedia.org/wiki/Idioma_croata croatas], de [http://es.wikipedia.org/wiki/Eslavo_eclesi%C3%A1stico eslavo eclesiástico] y  otras obras gramaticales y asimismo cuando fue escrito, "Gramatichno izkazane" de Krizhanich (1666). Los precursores de eslavística científica en el siglo XVIII son  V. Durih que era de la República Checa, M. Lomonosov y A. Schlózer en Rusia y otros. El primer filólogo eslava importante, que sentó las bases de eslavística científica, era el checo Josef Dobrovskij, quien escribió la gramática científica del [https://es.wikipedia.org/wiki/Antiguo_eslavo_eclesi%C3%A1stico antiguo eslavo eclesiástico] (1822), Gramática Checa (1809), la historia de la lengua y literatura checas (1792), y determinar el círculo de problemas que enfrenta la eslavistica de los siglos XIX y XX y  que aún mantienen relevancia hasta nuestros días: un estudio comparativo de las lenguas eslavas, el estudio del eslavo antiguo, la estructura gramatical de las lenguas eslavas modernas, tradición de Círilo y Metodio (es decir, el problema de la aparición de la escritura eslava y su desarrollo posterior).
 
 ==Círculos de Estudios Eslavos==
 
@@ -30,3 +30,29 @@ La lingüística polacá durante este período llevó a cabo trabajo lexicográf
 ==Comité Internacional de Eslavistas==
 
 En 1955, en la Reunión Internacional de Eslavistas en Belgrado fue fundado el Comité Internacional de Eslavistas (CIE). CIE agrupa a 28 comités nacionales eslavos. Dirige la preparación y organización del Congreso de Eslavistas, así como la labor de las comisiones eslavas internacionales, integrado en la CIE y en representación de las diferentes áreas de Estudios Eslavos. Como miembro asociado de la Federación Internacional incluye lenguas y literaturas modernas (FILLM {Fédération Internationale des Langues et modernes Littératures}). Los congresos internacionales eslavística normalmente se convocan cada 5 años alternativamente en uno de los países eslavos: 1929 (Praga, Brno, Bratislava), 1934 (Varsovia), 1939 (Belgrado), 1955 (Belgrado), 1958 (Moscú), 1963 (Sofía), 1968 (Praga), 1973 (Varsovia), 1978 (Zagreb), 1983 (Kiev), 1988 (Sofía).
+
+==Escuelas e institutos==
+
+*[https://en.wikipedia.org/wiki/UCL_School_of_Slavonic_and_East_European_Studies School of Slavonic and East European Studies]
+*[https://en.wikipedia.org/wiki/Harvard_Ukrainian_Research_Institute Harvard Ukrainian Research Institute]
+*[https://en.wikipedia.org/wiki/Centre_for_Ukrainian_Canadian_Studies Centre for Ukrainian Canadian Studies]
+*[https://en.wikipedia.org/wiki/Collegium_Russicum Collegium Russicum] (Vatican)
+*[https://en.wikipedia.org/wiki/Old_Church_Slavonic_Institute Old Church Slavonic Institute]
+
+==Véase también==
+
+*[https://en.wikipedia.org/wiki/Croatian_studies Estudios croatas]
+*[https://en.wikipedia.org/wiki/Czech_studies Estudios checos]
+*[https://en.wikipedia.org/wiki/Polish_studies Estudios polacos]
+*[https://en.wikipedia.org/wiki/Russian_studies Estudios rusos]
+*[https://en.wikipedia.org/wiki/Ukrainian_studies Estudios ucranianos]
+*[https://en.wikipedia.org/wiki/Kashubian_studies Estudios casubios]
+*[https://en.wikipedia.org/wiki/Macedonian_studies Estudios macedonios]
+*[https://en.wikipedia.org/wiki/List_of_linguists Lista de lingüistas]
+
+==Enlaces externos==
+
+*[http://www.ualberta.ca/~csp/cas/ Asociación Canadiense de eslavistas (inglés/francés)]
+*[http://www.slavicreview.illinois.edu/info/related.html Lista de revistas de estudios rusos, de Eurasia y Europa del Este]
+*[http://aseees.org/ Asociación americana para el avance de Estudios Eslavos]
+*[http://www.slavistik-portal.de/en.html Slavistik-Portal] Portal eslavístico (alemán)
