@@ -11,3 +11,17 @@ Hay numerosos ejemplos de personajes que figuran en los radicales que son merame
 ==Componentes fonéticos==
 
 También hay casos de los radicales que juegan un fonética y no una función semántica en caracteres, como 臼 ''jiu'' "un mortero" en "tío materno" 舅 ''Jiu'' (Shuowen enumera este bajo su 男 ''nán'' componente semántico, "macho", pero el 200 y pico de radicales utilizados en los diccionarios modernos no incluyen todos los componentes semánticos que se utilizan) y 舊 ''jiu'' "buho; viejo" (que aparece en el Lejano Oriente en 1141 bajo el encabezado 臼) p.;虎 ''hǔ'' "tigre" en 虖 ''hū'' "grito";鬼 ''guǐ'' (originalmente "casco"), ahora "fantasma", en 魁 ''Kui'', "líder";鹿 ''lu'' "venado" en 麓 ''Lu'', faldas;麻 ''má'' "cáñamo" en 麼 ''ma'', MO "pequeño";黃 ''huáng'' "amarillo" en 黌 ''hóng'' "una escuela";羽 ''yǔ'' "pluma" en 翌 ''yì'' "siguiente";齊 ''Qi'' en 齎 ''ji'' "para presentar";青 ''Qing'' en 靖 ''jìng'' "pacífica", 靚 ''jìng'' "para ornamento; tranquila"; y 靜 ''Jing'' "tranquilo", y así sucesivamente. En algunos casos, radicales elegidos arbitrariamente por coincidencia juegan un papel semántico en los caracteres enumerados debajo de ellos. En general, los componentes fonéticos no determinan la pronunciación exacta de un personaje, pero sólo dan una pista a un su pronunciación. Mientras que algunos personajes toman la pronunciación exacta de su componente fonético, otros toman sólo los sonidos iniciales o finales. De hecho, las pronunciaciones algunos personajes pueden no corresponden a la pronunciación de sus partes fonéticas en absoluto, que a veces es el caso con los personajes después de haber sido sometidos a la simplificación.
+
+
+
+
+8 phono-semantic compounds with phonetic part 也 (yě)[15]
+Character	Semantic part	Phonetic part	pinyin
+驰	马	也	chí
+池	水（氵）	也	chí
+施	方	也	shī
+拖	手 （扌）	也	tūo
+弛	弓	也	chí
+她	女	也	tā
+地	士	也	dì (de)
+他	人 （亻）	也	tā
