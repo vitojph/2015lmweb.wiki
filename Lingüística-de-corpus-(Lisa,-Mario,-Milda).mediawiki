@@ -25,7 +25,7 @@ Al lado del corpus escrito, existen también los corpora hablados que recogen di
 
 La transcripción ortográfica más conocida es la subtitulación de peliculas, mientras la transcripción fonética usa el alfabéto fonético.
 
-Los corpora hablados dependen de la situación en la que se habla: ruidos de fondo, equivocarse, vacilaciones et otros fenómenos hablados juegan un papel en el transcripto.
+Los corpora hablados dependen de la situación en la que se habla: ruidos de fondo, equivocarse, vacilaciones et otros fenómenos hablados juegan un papel en el transcripto, tanto como también volumen y intonación.
 
 ===Treebanks===
 (Del inglés: 'banco de arbol') Corpus con annotaciones sintácticas. Se usan para la investigación y la instalación de programas de descomposición.
