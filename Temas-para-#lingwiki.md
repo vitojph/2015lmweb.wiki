@@ -10,6 +10,8 @@ En la medida de lo posible, tratad de organizarlo por temas.
 ### Lenguaje y cerebro
 - [Neurolingüística](https://es.wikipedia.org/wiki/Neuroling%C3%BC%C3%ADstica), a partir del [borrador](https://github.com/vitojph/2015lmweb/wiki/Neuroling%C3%BC%C3%ADstica-(Editat%C3%B3n);-Miguel,-Marina,-Naza-y-Sara). 
 
+- [Lengua de señas rusa]() a partir del [boceto](https://github.com/vitojph/2015lmweb/wiki/Lenguaje-ruso-de-se%C3%B1as-(Ekaterina,Zarina)).
+
 
 ### Morfo-sintaxis
 - El concepto de [palabra](https://es.wikipedia.org/wiki/Palabra) y sus problemas de delimitación. 
