@@ -48,7 +48,6 @@ Se infieren de expresiones posesivas o determinativas ya que en cualquiera de el
 
 
 ==Teoría de la argumentación de Anscombre y Ducrot==
-
 A diferencia del resto de temas estudiados por la tradición pragmática anglosajona, que se centra en la adecuación de los enunciados a la situación externa, el trabajo de Anscombre y Ducrot apunta más al [http://es.wikipedia.org/wiki/Contexto_ling%C3%BC%C3%ADstico contexto lingüístico] y a la estructura interna del [http://es.wikipedia.org/wiki/An%C3%A1lisis_del_discurso discurso]; en particular, a las relaciones implicacionales o encadenamientos de la argumentación discursiva. En concreto, estos dos autores pretenden demostrar que el encadenamiento depende más de la estructura lingüística de los enunciados y de los elementos que los introducen o marcan, que de su contenido semántico o su estructura lógica estricta. Comúnmente, se entiende por [http://es.wikipedia.org/wiki/An%C3%A1lisis_del_discurso argumentación] tanto el conjunto de estrategias dirigidas a organizar adecuadamente un discurso persuasivo, como la estructura lógica del razonamiento subyacente. Ducrot y Anscombre consideran queargumentar es, básicamente, dar razones a favor de una conclusión:
 
  Un emisor hace una argumentación cuando presenta un enunciado (o un conjunto de enunciados) E1 [argumentos] para hacer admitir otro enunciado (o conjunto de enunciados) E2 [conclusión]1
@@ -79,7 +78,6 @@ En el análisis pragmático se analizan diferentes variables relevantes para la 
 
 
 ===Bibliografía===
-
 * Anscombre, J. C. y Ducrot, L'argumentation dans la langue Lieja: ed. Mardaga (2ª ed), Lieja, 1983. [Traducción española: La argumentación en la lengua, Madrid: Gredos, 1994].
 * Escandell, María Victoria (2006): Introducción a la pragmática, Anthropos: Madrid, 1996, y 2.ª ed. Barcelona: Ariel, 2006. [http://es.wikipedia.org/wiki/An%C3%A1lisis_del_discurso ISBN 978-84-344-8267-8].
 * Bertuccelli, M. (1993). Qué es la pragmática. Barcelona: Paidós, 1995.
